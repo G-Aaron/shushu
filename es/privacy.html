@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Política de privacidad · 熟塾 Shushu</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="inner">
+  <a class="brand" href="../index.html">熟塾 · Shushu</a>
+  <a href="./privacy.html" class="on">Privacidad</a>
+  <a href="./terms.html">Términos</a>
+  <a href="./support.html">Soporte</a>
+  <select class="lang" aria-label="Language" onchange="location.href=this.value">
+    <option value="../zh/privacy.html">中文</option>
+    <option value="../en/privacy.html">English</option>
+    <option value="../ja/privacy.html">日本語</option>
+    <option value="../ko/privacy.html">한국어</option>
+    <option value="../es/privacy.html" selected>Español</option>
+    <option value="../fr/privacy.html">Français</option>
+    <option value="../de/privacy.html">Deutsch</option>
+    <option value="../pt/privacy.html">Português</option>
+    <option value="../ru/privacy.html">Русский</option>
+    <option value="../ar/privacy.html">العربية</option>
+    <option value="../hi/privacy.html">हिन्दी</option>
+    <option value="../it/privacy.html">Italiano</option>
+  </select>
+</div></nav>
+<main>
+<h1>熟塾·灵: Política de privacidad</h1>
+<p><strong>Fecha de entrada en vigor: 1 de diciembre de 2026 | Versión 1.0</strong></p>
+<blockquote>
+<p>Operador: Beijing Shushu Intelligent Technology Co., Ltd. (en constitución)
+Correo electrónico de contacto: support@evokeself.com</p>
+</blockquote>
+<p><em>Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.</em></p>
+<p>Esta política se aplica a la aplicación para iOS / iPadOS «熟塾·灵» (nombre en inglés Shushu Soul, Bundle ID <code>com.shushu.cn.soul.learn</code>).</p>
+<h2>一、En una frase</h2>
+<p><strong>Tus datos de aprendizaje, por defecto, solo se almacenan en tu dispositivo.</strong> Únicamente cuando inicias sesión y utilizas la IA en la nube, el contenido de esa conversación se envía al proveedor del modelo para generar la respuesta; nosotros no almacenamos el contenido de los chats.</p>
+<h2>二、Qué información tratamos</h2>
+<table>
+<thead>
+<tr>
+<th>Categoría</th>
+<th>Contenido concreto</th>
+<th>Finalidad</th>
+<th>¿Sale del dispositivo?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Datos de aprendizaje</td>
+<td>Habilidades, tarjetas, registros de repaso, errores, estadísticas</td>
+<td>Prestar las funciones de aprendizaje y repaso</td>
+<td>No por defecto; si se activa la sincronización con iCloud, se guardan en tu base de datos privada de iCloud</td>
+</tr>
+<tr>
+<td>Contenido de las conversaciones</td>
+<td>El texto e imágenes que introduces en el chat, así como los fragmentos históricos necesarios para comprender el contexto</td>
+<td>Generar respuestas y crear tarjetas automáticamente</td>
+<td>Solo cuando inicias sesión y utilizas la IA en la nube se envían al proveedor del modelo; se conserva una copia en el dispositivo</td>
+</tr>
+<tr>
+<td>Identificador de cuenta</td>
+<td>El identificador anónimo de usuario devuelto por el inicio de sesión con Apple (sub), el correo electrónico y el nombre que aceptas compartir en la ventana de inicio de sesión con Apple, y un apodo opcional</td>
+<td>Inicio de sesión, identificación entre dispositivos y restauración de compras</td>
+<td>Sí, se almacena en nuestros servidores</td>
+</tr>
+<tr>
+<td>Suscripciones y créditos</td>
+<td>Identificador de la transacción, estado de la suscripción, saldo de créditos</td>
+<td>Proporcionar los beneficios Pro y la facturación</td>
+<td>Sí, se almacenan en nuestros servidores; los pagos los procesa Apple y nosotros <strong>no tenemos acceso</strong> a la información de tu tarjeta de pago</td>
+</tr>
+<tr>
+<td>Permisos del dispositivo</td>
+<td>Notificaciones, micrófono, cámara, fotos, archivos</td>
+<td>Recordatorios, entrada por voz, toma de fotos e importación de material</td>
+<td>Solo se accede a ellos cuando lo autorizas y según sea necesario; no se sube el carrete original</td>
+</tr>
+</tbody>
+</table>
+<p><strong>No recopilamos</strong>: ubicación precisa, contactos, calendario, datos de salud, identificador publicitario (IDFA) ni información biométrica. La versión actual <strong>no integra ningún SDK publicitario</strong>.</p>
+<h2>三、Cómo trata la IA en la nube tus conversaciones</h2>
+<ol>
+<li>Cuando envías un mensaje, la App transmite <strong>la entrada de esa vez</strong> y el contexto necesario a nuestro servidor;</li>
+<li>El servidor la reenvía al proveedor del modelo con las credenciales del modelo (actualmente <strong>DeepSeek (深度求索)</strong>, con servidores situados en China continental), que genera la respuesta;</li>
+<li>Una vez devuelta la respuesta, el servidor <strong>no escribe en la base de datos ni guarda el contenido de la conversación</strong>; solo registra los contadores de consumo necesarios (para el descuento de créditos y la limitación de frecuencia);</li>
+<li>El proveedor del modelo trata el contenido que recibe conforme a su propia política de privacidad; no podemos controlar su plazo de conservación, pero no le facilitamos tu identificador de cuenta.</li>
+</ol>
+<p>Si no deseas que el contenido salga del dispositivo, puedes: no iniciar sesión, o utilizar el modelo pequeño local / el modo tutor sin conexión, en cuyo caso la conversación se realiza íntegramente en el dispositivo.</p>
+<h2>四、Sincronización con iCloud (opcional, beneficio Pro)</h2>
+<p>Una vez activada, las tarjetas, los registros de repaso y el perfil del alma se escriben en <strong>la base de datos privada de tu propia cuenta de iCloud</strong> (CloudKit), alojada por Apple, a la que nosotros no podemos acceder. En China continental, iCloud es operado por 云上贵州 (GCBD). Si desactivas la sincronización, los datos solo se conservan en el dispositivo.</p>
+<h2>五、Plazos de conservación</h2>
+<ul>
+<li>Datos del dispositivo: hasta que elimines la App o los borres manualmente;</li>
+<li>Datos de la cuenta en el servidor: hasta que elimines tu cuenta; tras la eliminación, se suprimen o anonimizan en un plazo de 30 días;</li>
+<li>Contadores de consumo: se conservan 12 meses para conciliación y control de riesgos.</li>
+</ul>
+<h2>六、Menores de edad</h2>
+<ul>
+<li>Este producto está dirigido a estudiantes mayores de 12 años; los usuarios menores de 14 años deben utilizarlo bajo la supervisión de un tutor;</li>
+<li>La versión «熟塾·指导» está destinada al uso de padres y profesores; la versión para estudiantes no incluye chat abierto ni funciones sociales;</li>
+<li>No recopilamos de forma activa el nombre real, el centro educativo ni la dirección de los menores. Los tutores pueden contactarnos para eliminar los datos correspondientes.</li>
+</ul>
+<h2>七、Tus derechos</h2>
+<table>
+<thead>
+<tr>
+<th>Derecho</th>
+<th>Cómo ejercerlo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consultar/rectificar</td>
+<td>En la App, «Ajustes → 元灵与元力 (Alma y Poder) → Mi información» para consultar y editar los recuerdos de hechos</td>
+</tr>
+<tr>
+<td>Exportar</td>
+<td>Ajustes → Datos y privacidad → Exportar (JSON)</td>
+</tr>
+<tr>
+<td>Eliminar los datos del dispositivo</td>
+<td>Ajustes → Datos y privacidad → Borrar, o eliminar la App</td>
+</tr>
+<tr>
+<td>Eliminar la cuenta</td>
+<td>Ajustes → Cuenta y suscripción → Eliminar cuenta (eliminación en el servidor + revocación de la autorización de Apple; los datos de aprendizaje del dispositivo se conservan y tú decides si los borras)</td>
+</tr>
+<tr>
+<td>Reclamaciones</td>
+<td>Envía un correo a la dirección de contacto indicada arriba; responderemos en un plazo de 15 días hábiles</td>
+</tr>
+</tbody>
+</table>
+<h2>八、Seguridad</h2>
+<ul>
+<li>Las transmisiones utilizan HTTPS/TLS;</li>
+<li>Las credenciales criptográficas del servidor (claves del modelo) se almacenan cifradas con AES-256-GCM;</li>
+<li>El acceso a la base de datos requiere autorización y las operaciones de mantenimiento quedan registradas;</li>
+<li>En caso de incidente de seguridad de los datos, te lo comunicaremos conforme a la ley y lo notificaremos a las autoridades de supervisión.</li>
+</ul>
+<h2>九、Actualizaciones de la política</h2>
+<p>Los cambios sustanciales se notificarán mediante una ventana emergente en la App y se actualizará la fecha de entrada en vigor en esta página. El uso continuado implica la aceptación de la política actualizada.</p>
+<h2>十、Contacto</h2>
+<ul>
+<li>Correo electrónico: support@evokeself.com</li>
+</ul>
+</main>
+<footer>
+  <p>Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.</p>
+  <p>Contact: <a href="mailto:support@evokeself.com">support@evokeself.com</a> · © 2026 熟塾 Shushu</p>
+</footer>
+</body>
+</html>

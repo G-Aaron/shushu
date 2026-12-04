@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>개인정보 처리방침 · 熟塾 Shushu</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="inner">
+  <a class="brand" href="../index.html">熟塾 · Shushu</a>
+  <a href="./privacy.html" class="on">개인정보</a>
+  <a href="./terms.html">이용약관</a>
+  <a href="./support.html">지원</a>
+  <select class="lang" aria-label="Language" onchange="location.href=this.value">
+    <option value="../zh/privacy.html">中文</option>
+    <option value="../en/privacy.html">English</option>
+    <option value="../ja/privacy.html">日本語</option>
+    <option value="../ko/privacy.html" selected>한국어</option>
+    <option value="../es/privacy.html">Español</option>
+    <option value="../fr/privacy.html">Français</option>
+    <option value="../de/privacy.html">Deutsch</option>
+    <option value="../pt/privacy.html">Português</option>
+    <option value="../ru/privacy.html">Русский</option>
+    <option value="../ar/privacy.html">العربية</option>
+    <option value="../hi/privacy.html">हिन्दी</option>
+    <option value="../it/privacy.html">Italiano</option>
+  </select>
+</div></nav>
+<main>
+<h1>熟塾·灵 개인정보 처리방침</h1>
+<p><strong>시행일: 2026년 12월 1일｜버전 1.0</strong></p>
+<blockquote>
+<p>운영자: 베이징 슈슈 인텔리전트 테크놀로지 유한회사(설립 준비 중)
+문의 이메일: support@evokeself.com</p>
+</blockquote>
+<p>본 방침은 iOS / iPadOS 앱 「熟塾·灵」(영문명 Shushu Soul, Bundle ID <code>com.shushu.cn.soul.learn</code>)에 적용됩니다.</p>
+<blockquote>
+<p>본 문서는 참고용 번역본입니다. 중국어판과 차이가 있을 경우 중국어판이 우선합니다.</p>
+</blockquote>
+<h2>一. 한 줄 요약</h2>
+<p><strong>귀하의 학습 데이터는 기본적으로 귀하의 기기에만 존재합니다.</strong> 귀하가 로그인하여 클라우드 AI를 사용하는 경우에만 이번 대화 내용이 모델 서비스 제공업체에 전송되어 응답 생성에 사용되며, 당사는 채팅 내용을 저장하지 않습니다.</p>
+<h2>二. 당사가 처리하는 정보</h2>
+<table>
+<thead>
+<tr>
+<th>구분</th>
+<th>구체적 내용</th>
+<th>목적</th>
+<th>기기 외부로 이전 여부</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>학습 데이터</td>
+<td>스킬, 카드, 복습 기록, 오답, 통계</td>
+<td>학습 및 복습 기능 제공</td>
+<td>기본적으로 아니오. iCloud 동기화를 켜면 귀하 본인의 iCloud 비공개 데이터베이스에 저장</td>
+</tr>
+<tr>
+<td>대화 내용</td>
+<td>채팅에 입력한 텍스트, 이미지, 그리고 문맥 파악에 필요한 과거 대화 일부</td>
+<td>응답 생성, 자동 카드 생성</td>
+<td>귀하가 로그인하여 클라우드 AI를 사용할 때에만 모델 서비스 제공업체로 전송하며, 기기에 1부 저장</td>
+</tr>
+<tr>
+<td>계정 식별자</td>
+<td>Apple 로그인이 반환하는 익명 사용자 식별자(sub), Apple 로그인 창에서 공유에 동의한 이메일과 이름, 선택 입력한 닉네임</td>
+<td>로그인, 기기 간 식별, 구매 복원</td>
+<td>예. 당사 서버에 저장</td>
+</tr>
+<tr>
+<td>구독 및 포인트</td>
+<td>거래 식별자, 구독 상태, 포인트 잔액</td>
+<td>Pro 혜택 및 과금 제공</td>
+<td>예. 당사 서버에 저장. 결제는 Apple이 처리하며 당사는 귀하의 결제 카드 정보에 <strong>접근하지 않습니다</strong></td>
+</tr>
+<tr>
+<td>기기 권한</td>
+<td>알림, 마이크, 카메라, 사진 앨범, 파일</td>
+<td>알림, 음성 입력, 촬영/자료 가져오기</td>
+<td>귀하가 권한을 허용한 경우에만 필요에 따라 읽으며, 원본 사진 앨범은 업로드하지 않습니다</td>
+</tr>
+</tbody>
+</table>
+<p><strong>당사가 수집하지 않는 정보</strong>: 정확한 위치, 연락처, 캘린더, 건강 데이터, 광고 식별자(IDFA), 생체 인식 정보. 현행 버전은 <strong>어떤 광고 SDK도 연동하지 않았습니다</strong>.</p>
+<h2>三. 클라우드 AI의 대화 처리 방식</h2>
+<ol>
+<li>귀하가 메시지를 보내면 App은 <strong>이번 입력</strong>과 필요한 문맥을 당사 서버로 전송합니다.</li>
+<li>서버는 모델 자격 증명을 함께 담아 모델 서비스 제공업체(현재 <strong>深度求索 DeepSeek</strong>, 서버는 중국 국내에 위치)로 전달하며, 해당 제공업체가 응답을 생성합니다.</li>
+<li>응답이 반환된 후 서버는 <strong>데이터베이스에 기록하지 않고 대화 내용을 저장하지 않으며</strong>, 필요한 사용량 카운트(포인트 차감 및 호출 제한용)만 기록합니다.</li>
+<li>모델 서비스 제공업체는 수신한 내용을 자체 개인정보 처리방침에 따라 처리하며, 당사는 그 보존 기간을 통제할 수 없습니다. 다만 당사는 해당 제공업체에 귀하의 계정 식별자를 제공하지 않습니다.</li>
+</ol>
+<p>귀하가 내용이 기기 외부로 나가는 것을 원하지 않으시면 로그인하지 않거나 로컬 소형 모델/오프라인 튜터 모드를 사용하시면 됩니다. 이 경우 대화는 전적으로 기기에서 완결됩니다.</p>
+<h2>四. iCloud 동기화(선택 사항, Pro 혜택)</h2>
+<p>활성화하면 카드, 복습 기록, 영혼 프로필이 <strong>귀하 본인 iCloud 계정 아래의 비공개 데이터베이스</strong>(CloudKit)에 기록되며, Apple이 호스팅하므로 당사는 이를 읽을 수 없습니다. 중국 본토의 iCloud는 云上贵州(윈상구이저우)가 운영합니다. 동기화를 끄면 데이터는 기기에만 보관됩니다.</p>
+<h2>五. 보관 기간</h2>
+<ul>
+<li>기기 내 데이터: 귀하가 App을 삭제하거나 직접 비울 때까지</li>
+<li>서버 계정 데이터: 귀하가 계정을 해지할 때까지. 해지 후 30일 이내에 삭제 또는 익명화</li>
+<li>사용량 카운트: 정산 및 리스크 관리를 위해 12개월 보관</li>
+</ul>
+<h2>六. 미성년자</h2>
+<ul>
+<li>본 제품은 12세 이상 학습자를 대상으로 하며, 만 14세 미만 사용자는 보호자의 지도 아래 사용해야 합니다.</li>
+<li>「熟塾·지도」 앱은 학부모/교사가 사용하며, 학생용 앱에는 개방형 채팅 및 소셜 기능이 포함되지 않습니다.</li>
+<li>당사는 미성년자의 실명, 학교, 주소를 능동적으로 수집하지 않습니다. 보호자는 당사에 연락하여 관련 데이터를 삭제할 수 있습니다.</li>
+</ul>
+<h2>七. 귀하의 권리</h2>
+<table>
+<thead>
+<tr>
+<th>권리</th>
+<th>방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>열람/정정</td>
+<td>App 내 「설정 → 원령과 원력 → 내 정보」에서 사실 기억을 열람하고 편집</td>
+</tr>
+<tr>
+<td>내보내기</td>
+<td>설정 → 데이터 및 개인정보 → 내보내기(JSON)</td>
+</tr>
+<tr>
+<td>기기 데이터 삭제</td>
+<td>설정 → 데이터 및 개인정보 → 비우기, 또는 App 삭제</td>
+</tr>
+<tr>
+<td>계정 해지</td>
+<td>설정 → 계정 및 멤버십 → 계정 해지(서버 계정 삭제 + Apple 권한 철회, 기기 내 학습 데이터는 보관되며 삭제 여부는 귀하가 결정)</td>
+</tr>
+<tr>
+<td>민원 제기</td>
+<td>상단 문의 이메일로 메일을 보내시면 당사는 15영업일 이내에 회신합니다</td>
+</tr>
+</tbody>
+</table>
+<h2>八. 보안</h2>
+<ul>
+<li>전송에는 HTTPS/TLS를 사용합니다.</li>
+<li>서버의 암호학적 자격 증명(모델 Key)은 AES-256-GCM으로 암호화하여 저장합니다.</li>
+<li>데이터베이스 접근에는 권한이 필요하며, 운영 작업은 기록으로 남깁니다.</li>
+<li>데이터 보안 사고가 발생하면 법률이 요구하는 바에 따라 귀하에게 고지하고 감독 부문에 보고합니다.</li>
+</ul>
+<h2>九. 방침의 변경</h2>
+<p>중대한 변경은 App 내 팝업으로 안내하고 본 페이지의 시행일을 갱신합니다. 계속 사용하는 것은 변경된 방침에 동의하는 것으로 간주됩니다.</p>
+<h2>十. 문의처</h2>
+<ul>
+<li>이메일: support@evokeself.com</li>
+</ul>
+</main>
+<footer>
+  <p>본 문서는 참고용 번역본입니다. 중국어판과 차이가 있을 경우 중국어판이 우선합니다.</p>
+  <p>Contact: <a href="mailto:support@evokeself.com">support@evokeself.com</a> · © 2026 熟塾 Shushu</p>
+</footer>
+</body>
+</html>

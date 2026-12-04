@@ -59,3 +59,14 @@ footer a{color:var(--muted)}
   main{padding:26px 16px 70px}
   nav .inner{padding:10px 16px; gap:14px}
 }
+
+/* multilingual nav + RTL */
+nav a.brand{color:var(--fg); font-weight:600; font-size:15px; margin-right:auto; letter-spacing:-.01em}
+nav select.lang{
+  margin-left:auto; max-width:180px; padding:5px 8px; border:1px solid var(--line);
+  border-radius:8px; background:var(--bg); color:var(--fg); font-size:13px;
+}
+html[dir="rtl"] body{text-align:right}
+html[dir="rtl"] table th,html[dir="rtl"] table td{text-align:right}
+html[dir="rtl"] ul,html[dir="rtl"] ol{padding-right:22px; padding-left:0}
+html[dir="rtl"] .lede{border-left:0; border-right:3px solid var(--accent)}

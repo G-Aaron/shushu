@@ -1,105 +1,158 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Privacy Policy · 元灵</title>
+<title>Privacy Policy · 熟塾 Shushu</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-
 <nav><div class="inner">
-  <span class="brand">元灵</span>
+  <a class="brand" href="../index.html">熟塾 · Shushu</a>
   <a href="./privacy.html" class="on">Privacy</a>
   <a href="./terms.html">Terms</a>
   <a href="./support.html">Support</a>
-  <a href="../zh/privacy.html" style="margin-left:auto">中文</a>
+  <select class="lang" aria-label="Language" onchange="location.href=this.value">
+    <option value="../zh/privacy.html">中文</option>
+    <option value="../en/privacy.html" selected>English</option>
+    <option value="../ja/privacy.html">日本語</option>
+    <option value="../ko/privacy.html">한국어</option>
+    <option value="../es/privacy.html">Español</option>
+    <option value="../fr/privacy.html">Français</option>
+    <option value="../de/privacy.html">Deutsch</option>
+    <option value="../pt/privacy.html">Português</option>
+    <option value="../ru/privacy.html">Русский</option>
+    <option value="../ar/privacy.html">العربية</option>
+    <option value="../hi/privacy.html">हिन्दी</option>
+    <option value="../it/privacy.html">Italiano</option>
+  </select>
 </div></nav>
-
 <main>
-
-<h1>Privacy Policy</h1>
-<p class="meta">Last updated: 2026-12-03</p>
-<p class="meta">Applies to version 1.0 and later</p>
-
-<p>Renpeng Gao ("we", "us") develops and operates <strong>元灵</strong> (the "App"). This policy explains how the App handles your information.</p>
-
-<div class="lede">
-  <strong>In one sentence: the App does not transmit data over the network, has no server, and collects no personal information from you. Everything you create stays on your own device and is deleted when you delete the App.</strong>
-</div>
-
-<h2>1. Information We Do Not Collect</h2>
-<p>The App is a standalone, offline application. It contains no backend server and does not transmit your personal data to us or to any third party. Accordingly, we do <strong>not</strong> collect:</p>
-<ul>
-  <li>Identity information such as your name, phone number, email address, or government ID;</li>
-  <li>Account credentials — the App has no account system and requires no sign-in;</li>
-  <li>Device identifiers (IDFA, IDFV, IMEI), location, contacts, call logs, or SMS;</li>
-  <li>Advertising identifiers, and we do not run ads or cross-app tracking;</li>
-  <li>Usage analytics, behavioural events, or crash reports.</li>
-</ul>
-
-<h2>2. Data Stored on Your Device</h2>
+<h1>熟塾·灵 Privacy Policy</h1>
+<p><strong>Effective Date: December 1, 2026 | Version 1.0</strong></p>
+<p><em>This is a convenience translation. If there is any conflict, the Chinese version prevails.</em></p>
+<blockquote>
+<p>Operator: Beijing Shushu Intelligent Technology Co., Ltd. (in formation)
+Contact email: support@evokeself.com</p>
+</blockquote>
+<p>This policy applies to the iOS / iPadOS app "熟塾·灵" (English name Shushu Soul, Bundle ID <code>com.shushu.cn.soul.learn</code>).</p>
+<h2>1. In a Nutshell</h2>
+<p><strong>Your learning data is stored only on your device by default.</strong> Only when you sign in and use cloud AI is the content of that conversation sent to the model provider in order to generate a reply; we do not store chat content.</p>
+<h2>2. What Information We Process</h2>
 <table>
-  <thead><tr><th>Data</th><th>Where it lives</th><th>Uploaded?</th><th>How to delete</th></tr></thead>
-  <tbody>
-    <tr><td>Content you create in the App</td><td>The App's sandbox on your device</td><td>No</td><td>Delete in-app, or delete the App</td></tr>
-    <tr><td>App preferences</td><td>Local UserDefaults</td><td>No</td><td>Delete the App</td></tr>
-  </tbody>
+<thead>
+<tr>
+<th>Category</th>
+<th>Details</th>
+<th>Purpose</th>
+<th>Leaves the Device</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learning data</td>
+<td>Skills, cards, review records, incorrect answers, statistics</td>
+<td>Provide learning and review features</td>
+<td>No by default; once iCloud sync is enabled, stored in your own private iCloud database</td>
+</tr>
+<tr>
+<td>Conversation content</td>
+<td>The text and images you enter in chat, and the historical excerpts needed to understand the context</td>
+<td>Generate replies, automatically create cards</td>
+<td>Sent to the model provider only when you sign in and use cloud AI; a copy is kept on the device</td>
+</tr>
+<tr>
+<td>Account identifier</td>
+<td>The anonymous user identifier (sub) returned by Sign in with Apple, the email address and name you agree to share in the Apple sign-in dialog, and an optional nickname</td>
+<td>Sign-in, cross-device recognition, purchase restoration</td>
+<td>Yes, stored on our servers</td>
+</tr>
+<tr>
+<td>Subscription and credits</td>
+<td>Transaction identifiers, subscription status, credit balance</td>
+<td>Provide Pro benefits and billing</td>
+<td>Yes, stored on our servers; payment is handled by Apple, and we <strong>do not have access to</strong> your payment card information</td>
+</tr>
+<tr>
+<td>Device permissions</td>
+<td>Notifications, microphone, camera, photo library, files</td>
+<td>Reminders, voice input, taking photos / importing materials</td>
+<td>Read only as needed and only after you grant permission; the original photo library is not uploaded</td>
+</tr>
+</tbody>
 </table>
-<p>Deleting the App removes this data from your device. If you have iCloud Backup enabled, the data may be included in your own iCloud backup — that backup belongs to your Apple Account, and we cannot access it.</p>
-
-<h2>3. Device Permissions</h2>
-<p>The App currently requests <strong>no system permissions</strong>.</p>
-<p>If a future version needs the camera, photo library, microphone, or notifications, we will request permission at the moment you use that feature, explain the purpose in this policy, and process the data on-device only. You can revoke any permission at any time in iOS Settings → 元灵, and declining does not affect other features.</p>
-
-<h2>4. In-App Purchases</h2>
-<p>If you buy a paid feature, the transaction is handled by Apple through the App Store. We do <strong>not</strong> receive or store your payment details (card number, billing address, and similar are collected and held by Apple). We only receive Apple's transaction receipt in order to unlock the purchased feature. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
-
-<h2>5. Third-Party SDKs</h2>
-<p>The App integrates <strong>no</strong> third-party analytics, advertising, push-notification, or crash-reporting SDKs.</p>
-<p>If a future version adds one, we will name the provider, the data it collects, and its purpose in this policy, update the App Store privacy labels accordingly, and only ship it after this policy is updated.</p>
-
-<h2>6. Data Security</h2>
-<p>Your data resides only in the App's sandbox and is protected by iOS sandboxing together with your device passcode and Face ID / Touch ID. We have no ability to access, export, or delete data on your device.</p>
-<p>Please note that anyone who can unlock your device can see the App's content, and that data may be lost if the device is lost or damaged. Back up anything important.</p>
-
+<p><strong>We do not collect</strong>: precise location, contacts, calendar, health data, advertising identifiers (IDFA), or biometric information. The current version <strong>does not integrate any advertising SDK</strong>.</p>
+<h2>3. How Cloud AI Handles Your Conversations</h2>
+<ol>
+<li>When you send a message, the App sends <strong>this input</strong> and the necessary context to our server;</li>
+<li>The server forwards them, together with the model credentials, to the model provider (currently <strong>DeepSeek</strong>, with servers located in mainland China), which generates the reply;</li>
+<li>After the reply is returned, the server <strong>does not write it to a database and does not store the conversation content</strong>, recording only the necessary usage counts (for credit deduction and rate limiting);</li>
+<li>The model provider processes the content it receives in accordance with its own privacy policy; we cannot control its retention period, but we do not provide it with your account identifier.</li>
+</ol>
+<p>If you do not want content to leave your device, you can choose not to sign in, or use the local small model / offline tutor mode, in which case conversations are completed entirely on the device.</p>
+<h2>4. iCloud Sync (Optional, a Pro Benefit)</h2>
+<p>Once enabled, cards, review records and the Soul Profile are written to a <strong>private database under your own iCloud account</strong> (CloudKit), hosted by Apple, which we cannot read. iCloud in mainland China is operated by Guizhou Cloud Big Data (云上贵州). After sync is turned off, data remains only on the device.</p>
+<h2>5. Retention Periods</h2>
+<ul>
+<li>Data on the device: until you delete the App or clear it manually;</li>
+<li>Server account data: until you delete your account; deleted or anonymized within 30 days after deletion;</li>
+<li>Usage counts: retained for 12 months for reconciliation and risk control.</li>
+</ul>
+<h2>6. Minors</h2>
+<ul>
+<li>This product is intended for learners aged 12 and above; users under 14 should use it under the guidance of a guardian;</li>
+<li>The "熟塾·指导" (Shushu Guidance) app is used by parents and teachers; the student app does not include open chat or social features;</li>
+<li>We do not proactively collect minors' real names, schools or addresses. Guardians may contact us to delete the relevant data.</li>
+</ul>
 <h2>7. Your Rights</h2>
-<p>Because the App collects no personal data, there is no server-side record for us to disclose, correct, or erase. You exercise control directly on your device:</p>
+<table>
+<thead>
+<tr>
+<th>Right</th>
+<th>How to Exercise It</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Access / correct</td>
+<td>View and edit factual memories in the App under "Settings → Spirit and Power → My Information"</td>
+</tr>
+<tr>
+<td>Export</td>
+<td>Settings → Data and Privacy → Export (JSON)</td>
+</tr>
+<tr>
+<td>Delete device data</td>
+<td>Settings → Data and Privacy → Clear, or delete the App</td>
+</tr>
+<tr>
+<td>Delete account</td>
+<td>Settings → Account and Membership → Delete Account (the account is deleted on the server and the Apple authorization is revoked; learning data on the device is retained, and it is up to you whether to clear it)</td>
+</tr>
+<tr>
+<td>Complaints</td>
+<td>Email the contact address above; we will reply within 15 business days</td>
+</tr>
+</tbody>
+</table>
+<h2>8. Security</h2>
 <ul>
-  <li><strong>Access and correction:</strong> view and edit your content inside the App;</li>
-  <li><strong>Erasure:</strong> delete individual items in the App, or delete the App to remove everything;</li>
-  <li><strong>Withdraw consent:</strong> turn off any permission granted to the App in iOS Settings.</li>
+<li>HTTPS/TLS is used for transmission;</li>
+<li>Server-side cryptographic credentials (model keys) are stored encrypted with AES-256-GCM;</li>
+<li>Database access requires authorization, and operations are logged;</li>
+<li>In the event of a data security incident, we will notify you and report to the regulatory authorities as required by law.</li>
 </ul>
-
-<h3>If you are in the EEA, the UK, or Switzerland</h3>
-<p>We do not process your personal data, so there is no processing to which the GDPR or UK GDPR data-subject rights (access, rectification, erasure, restriction, portability, objection) would attach. If you believe we hold data about you, contact us and we will confirm and, where applicable, act on your request within one month.</p>
-
-<h3>If you are a California resident</h3>
-<p>We do not collect, sell, or share personal information as those terms are defined by the CCPA/CPRA, and we do not respond to "Do Not Sell or Share My Personal Information" signals because there is nothing to opt out of.</p>
-
-<h3>If you are in mainland China</h3>
-<p>The App processes no personal information as defined by the Personal Information Protection Law (PIPL). See the <a href="../zh/privacy.html">Chinese version</a> for the version of this policy applicable in mainland China.</p>
-
-<h2>8. Children's Privacy</h2>
-<p>The App collects no personal information from anyone, including children. Users under 13 (or the minimum age in your jurisdiction) should use the App with the involvement of a parent or guardian.</p>
-
-<h2>9. Changes to This Policy</h2>
-<p>If a future version adds networking features or third-party services, we will update this policy, notify you in the App, and only then make the change effective. The date at the top reflects the latest revision.</p>
-
-<h2>10. Contact</h2>
+<h2>9. Policy Updates</h2>
+<p>Material changes will be announced in an in-App pop-up, and the effective date on this page will be updated. Continued use constitutes acceptance of the updated policy.</p>
+<h2>10. Contact Us</h2>
 <ul>
-  <li><strong>Developer:</strong> Renpeng Gao</li>
-  <li><strong>Email:</strong> <a href="mailto:support@evokeself.com">support@evokeself.com</a></li>
+<li>Email: support@evokeself.com</li>
 </ul>
-<p>We aim to respond within 30 days. If you are in the EEA or UK, you also have the right to lodge a complaint with your local supervisory authority.</p>
-
 </main>
-
 <footer>
-  © 2026-12-03 Renpeng Gao · <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a> · <a href="../zh/privacy.html">中文</a>
+  <p>This is a convenience translation. If there is any conflict, the Chinese version prevails.</p>
+  <p>Contact: <a href="mailto:support@evokeself.com">support@evokeself.com</a> · © 2026 熟塾 Shushu</p>
 </footer>
-
 </body>
 </html>
