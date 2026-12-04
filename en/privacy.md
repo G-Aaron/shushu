@@ -4,7 +4,7 @@
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
-> Operator: Beijing Shushu Intelligent Technology Co., Ltd. (in formation)
+> Operator: Renpeng Gao (高仁鹏), an individual developer
 > Contact email: support@evokeself.com
 
 This policy applies to the iOS / iPadOS app "熟塾·灵" (English name Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`).

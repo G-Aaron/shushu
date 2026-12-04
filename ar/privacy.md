@@ -4,7 +4,7 @@
 
 > هذه ترجمة تسهيلية. وفي حال وجود أي تعارض، تكون النسخة الصينية هي المرجع.
 
-> الجهة المشغّلة: Beijing Shushu Intelligent Technology Co., Ltd. (قيد التأسيس)
+> الجهة المشغّلة: رينبنغ قاو (高仁鹏)، مطوّر فردي
 > البريد الإلكتروني للتواصل: support@evokeself.com
 
 تنطبق هذه السياسة على تطبيق iOS / iPadOS «熟塾·灵» (الاسم الإنجليزي Shushu Soul، Bundle ID `com.shushu.cn.soul.learn`).

@@ -2,7 +2,7 @@
 
 **시행일: 2026년 12월 1일｜버전 1.0**
 
-> 운영자: 베이징 슈슈 인텔리전트 테크놀로지 유한회사(설립 준비 중)
+> 운영자: 가오런펑(高仁鹏, 개인 개발자)
 > 문의 이메일: support@evokeself.com
 
 본 방침은 iOS / iPadOS 앱 「熟塾·灵」(영문명 Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`)에 적용됩니다.

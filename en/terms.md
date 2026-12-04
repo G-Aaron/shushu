@@ -5,7 +5,7 @@
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
 ## 1. Scope of the Agreement
-This agreement sets out the terms between you and Beijing Shushu Intelligent Technology Co., Ltd. (in formation) (hereinafter "we") regarding the "熟塾·灵" application. Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
+This agreement sets out the terms between you and Renpeng Gao (高仁鹏), an individual developer (hereinafter "we") regarding the "熟塾·灵" application. Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
 
 ## 2. Services
 We provide artificial-intelligence-based learning assistance services, including conversational explanations, automatic generation of memory cards, review scheduling, learning statistics and cross-device sync. The services may be adjusted with version updates.

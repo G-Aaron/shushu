@@ -5,7 +5,7 @@
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*
 
 ## 1. Alcance del acuerdo
-Este acuerdo regula la relación entre tú y Beijing Shushu Intelligent Technology Co., Ltd. (en constitución) (en adelante, «nosotros») en relación con la aplicación «熟塾·灵». La descarga, instalación o uso implica la aceptación de este acuerdo y de la Política de privacidad.
+Este acuerdo regula la relación entre tú y Renpeng Gao (高仁鹏), desarrollador individual (en adelante, «nosotros») en relación con la aplicación «熟塾·灵». La descarga, instalación o uso implica la aceptación de este acuerdo y de la Política de privacidad.
 
 ## 2. Contenido del servicio
 Prestamos un servicio de apoyo al aprendizaje basado en inteligencia artificial, que incluye explicaciones mediante conversación, generación automática de tarjetas de memoria, programación de repasos, estadísticas de aprendizaje y sincronización entre dispositivos. El servicio podrá ajustarse con las actualizaciones de versión.

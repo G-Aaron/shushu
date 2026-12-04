@@ -4,7 +4,7 @@
 
 *Dies ist eine Übersetzung aus Höflichkeit. Bei Abweichungen ist die chinesische Fassung maßgeblich.*
 
-> Betreiber: Beijing Shushu Intelligent Technology Co., Ltd. (in Gründung)
+> Betreiber: Renpeng Gao (高仁鹏), Einzelentwickler
 > Kontakt-E-Mail: support@evokeself.com
 
 Diese Erklärung gilt für die iOS-/iPadOS-App „熟塾·灵" (englischer Name: Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`).

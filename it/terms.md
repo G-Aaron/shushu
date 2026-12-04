@@ -6,7 +6,7 @@
 
 ## 1. Ambito
 
-I presenti termini regolano il rapporto tra Lei e Beijing Shushu Intelligent Technology Co., Ltd. (in costituzione) («noi») relativamente all'app «Shushu Soul» (熟塾·灵). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
+I presenti termini regolano il rapporto tra Lei e Renpeng Gao (高仁鹏), sviluppatore individuale («noi») relativamente all'app «Shushu Soul» (熟塾·灵). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
 
 ## 2. Servizi
 

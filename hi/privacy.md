@@ -4,7 +4,7 @@
 
 यह एक सुविधा अनुवाद है। किसी भी विरोधाभास की स्थिति में चीनी संस्करण मान्य होगा।
 
-> संचालक: Beijing Shushu Intelligent Technology Co., Ltd. (स्थापना के अधीन)
+> संचालक: रे नपेंग गाओ (高仁鹏), स्वतंत्र डेवलपर
 > संपर्क ईमेल: support@evokeself.com
 
 यह नीति iOS / iPadOS ऐप "熟塾·灵" (अंग्रेज़ी नाम Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`) पर लागू होती है।

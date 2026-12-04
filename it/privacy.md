@@ -2,7 +2,7 @@
 
 **Data di efficacia: 1 dicembre 2026 | Versione 1.0**
 
-> Titolare del trattamento: Beijing Shushu Intelligent Technology Co., Ltd. (in costituzione)
+> Titolare del trattamento: Renpeng Gao (高仁鹏), sviluppatore individuale
 > Email di contatto: support@evokeself.com
 
 La presente informativa si applica all'app iOS/iPadOS «Shushu Soul» (熟塾·灵) (Bundle ID `com.shushu.cn.soul.learn`).

@@ -4,7 +4,7 @@
 
 **Date d'entrée en vigueur : 1er décembre 2026 | Version 1.0**
 
-> Exploitant : Beijing Shushu Intelligent Technology Co., Ltd. (en cours de constitution)
+> Exploitant : Renpeng Gao (高仁鹏), développeur individuel
 > E-mail de contact : support@evokeself.com
 
 La présente politique s'applique à l'application iOS / iPadOS « 熟塾·灵 » (nom anglais Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`).
