@@ -6,7 +6,7 @@
 
 ## 1. Geltungsbereich
 
-Diese Vereinbarung regelt das Verhältnis zwischen Ihnen und der Renpeng Gao (高仁鹏), Einzelentwickler (nachfolgend „wir") in Bezug auf die Shushu-App-Familie („熟塾·专业版", „熟塾", „Shushu Soul"). Mit dem Herunterladen, Installieren oder Nutzen erklären Sie sich mit dieser Vereinbarung und der Datenschutzerklärung einverstanden.
+Diese Vereinbarung regelt das Verhältnis zwischen Ihnen und der Renpeng Gao, Einzelentwickler (nachfolgend „wir") in Bezug auf die Shushu-App-Familie („熟塾·专业版", „熟塾", „Shushu Soul"). Mit dem Herunterladen, Installieren oder Nutzen erklären Sie sich mit dieser Vereinbarung und der Datenschutzerklärung einverstanden.
 
 ## 2. Leistungsumfang
 

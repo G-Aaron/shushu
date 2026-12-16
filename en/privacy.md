@@ -4,7 +4,7 @@
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
-> Operator: Renpeng Gao (高仁鹏), an individual developer
+> Operator: Renpeng Gao, an individual developer
 > Contact email: support@evokeself.com
 
 This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Consumer "熟塾" / Shushu Soul (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).

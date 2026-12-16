@@ -5,7 +5,7 @@
 > Esta é uma tradução de cortesia. Em caso de conflito, prevalece a versão em chinês.
 
 ## 1. Escopo do contrato
-Este contrato é o acordo entre você e Renpeng Gao (高仁鹏), desenvolvedor individual (doravante "nós") a respeito da família de aplicativos Shushu («熟塾·专业版», «熟塾», «Shushu Soul»). O download, a instalação ou o uso implicam concordância com este contrato e com a Política de Privacidade.
+Este contrato é o acordo entre você e Renpeng Gao, desenvolvedor individual (doravante "nós") a respeito da família de aplicativos Shushu («熟塾·专业版», «熟塾», «Shushu Soul»). O download, a instalação ou o uso implicam concordância com este contrato e com a Política de Privacidade.
 
 ## 2. Conteúdo do serviço
 Prestamos serviços de apoio à aprendizagem baseados em inteligência artificial, incluindo explicações por conversa, geração automática de cartões de memória, agendamento de revisões, estatísticas de aprendizagem e sincronização entre dispositivos. O serviço pode ser ajustado com as atualizações de versão.

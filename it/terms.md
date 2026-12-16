@@ -6,7 +6,7 @@
 
 ## 1. Ambito
 
-I presenti termini regolano il rapporto tra Lei e Renpeng Gao (高仁鹏), sviluppatore individuale («noi») relativamente alla famiglia di app Shushu («熟塾·专业版», «熟塾», «Shushu Soul»). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
+I presenti termini regolano il rapporto tra Lei e Renpeng Gao, sviluppatore individuale («noi») relativamente alla famiglia di app Shushu («熟塾·专业版», «熟塾», «Shushu Soul»). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
 
 ## 2. Servizi
 

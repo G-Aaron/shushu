@@ -4,7 +4,7 @@
 
 > Esta é uma tradução de cortesia. Em caso de conflito, prevalece a versão em chinês.
 
-> Operadora: Renpeng Gao (高仁鹏), desenvolvedor individual
+> Operadora: Renpeng Gao, desenvolvedor individual
 > E-mail de contato: support@evokeself.com
 
 Esta política se aplica à família de apps Shushu no iOS / iPadOS: 「熟塾·专业版」(`com.shushu.learn`), 「熟塾」(`com.shushu.cn.soul.learn`) e Shushu Soul internacional (`com.shushu.soul.learn`).

@@ -4,7 +4,7 @@
 
 **Date d'entrée en vigueur : 14 décembre 2026 | Version 1.1**
 
-> Exploitant : Renpeng Gao (高仁鹏), développeur individuel
+> Exploitant : Renpeng Gao, développeur individuel
 > E-mail de contact : support@evokeself.com
 
 La présente politique s'applique à la famille d'applications Shushu sur iOS / iPadOS : « 熟塾·专业版 » (`com.shushu.learn`), « 熟塾 » (`com.shushu.cn.soul.learn`) et « Shushu Soul » internationale (`com.shushu.soul.learn`).

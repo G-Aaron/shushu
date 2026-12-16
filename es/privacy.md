@@ -2,7 +2,7 @@
 
 **Fecha de entrada en vigor: 14 de diciembre de 2026 | Versión 1.1**
 
-> Operador: Renpeng Gao (高仁鹏), desarrollador individual
+> Operador: Renpeng Gao, desarrollador individual
 > Correo electrónico de contacto: support@evokeself.com
 
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*

@@ -4,7 +4,7 @@
 
 यह एक सुविधा अनुवाद है। किसी भी विरोधाभास की स्थिति में चीनी संस्करण मान्य होगा।
 
-> संचालक: रे नपेंग गाओ (高仁鹏), स्वतंत्र डेवलपर
+> संचालक: रे नपेंग गाओ, स्वतंत्र डेवलपर
 > संपर्क ईमेल: support@evokeself.com
 
 यह नीति iOS / iPadOS पर "熟塾" श्रृंखला ("熟塾·专业版" `com.shushu.learn`, "熟塾" `com.shushu.cn.soul.learn`, Shushu Soul International `com.shushu.soul.learn`) पर लागू होती है।

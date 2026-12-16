@@ -4,7 +4,7 @@
 
 *Dies ist eine Übersetzung aus Höflichkeit. Bei Abweichungen ist die chinesische Fassung maßgeblich.*
 
-> Betreiber: Renpeng Gao (高仁鹏), Einzelentwickler
+> Betreiber: Renpeng Gao, Einzelentwickler
 > Kontakt-E-Mail: support@evokeself.com
 
 Diese Erklärung gilt für die Shushu-App-Familie auf iOS/iPadOS: „熟塾·专业版" (`com.shushu.learn`), „熟塾" (`com.shushu.cn.soul.learn`) und „Shushu Soul" international (`com.shushu.soul.learn`).
