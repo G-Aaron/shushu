@@ -5,7 +5,7 @@
 **Date d'entrée en vigueur : 14 décembre 2026 | Version 1.1**
 
 ## 1. Champ d'application
-Les présentes conditions constituent l'accord conclu entre vous et Renpeng Gao, développeur individuel (ci-après « nous ») au sujet de la famille d'applications Shushu (« 熟塾·专业版 », « 熟塾 », « Shushu Soul »). Le téléchargement, l'installation ou l'utilisation vaut acceptation des présentes conditions et de la Politique de confidentialité.
+Les présentes conditions constituent l'accord conclu entre vous et Renpeng Gao, développeur individuel (ci-après « nous ») au sujet de la famille d'applications Shushu (« 熟塾·专业版 », « 熟塾 » (Flagship), « Shushu Soul »). Le téléchargement, l'installation ou l'utilisation vaut acceptation des présentes conditions et de la Politique de confidentialité.
 
 ## 2. Contenu du service
 Nous fournissons un service d'assistance à l'apprentissage fondé sur l'intelligence artificielle, comprenant des explications par dialogue, la génération automatique de cartes de mémorisation, la planification des révisions, des statistiques d'apprentissage et la synchronisation entre appareils. Le service peut être modifié au fil des mises à jour.

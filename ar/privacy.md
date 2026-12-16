@@ -7,7 +7,7 @@
 > الجهة المشغّلة: رينبنغ قاو، مطوّر فردي
 > البريد الإلكتروني للتواصل: support@evokeself.com
 
-تنطبق هذه السياسة على عائلة تطبيقات Shushu على iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`)، «熟塾» (`com.shushu.cn.soul.learn`)، وShushu Soul الدولية (`com.shushu.soul.learn`).
+تنطبق هذه السياسة على عائلة تطبيقات Shushu على iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`)، «熟塾» (النسخة الرائدة، `com.shushu.cn.soul.learn`)، وShushu Soul الدولية (`com.shushu.soul.learn`).
 
 ## أولاً: شرح في سطر واحد
 

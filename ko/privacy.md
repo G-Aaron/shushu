@@ -5,7 +5,7 @@
 > 운영자: Renpeng Gao(개인 개발자)
 > 문의 이메일: support@evokeself.com
 
-본 방침은 iOS / iPadOS의 「熟塾」 시리즈(프로 「熟塾·专业版」 `com.shushu.learn`, 「熟塾」 `com.shushu.cn.soul.learn`, 해외 Shushu Soul `com.shushu.soul.learn`)에 적용됩니다.
+본 방침은 iOS / iPadOS의 「熟塾」 시리즈(프로 「熟塾·专业版」 `com.shushu.learn`, 플래그십 「熟塾」 `com.shushu.cn.soul.learn`, 해외 Shushu Soul `com.shushu.soul.learn`)에 적용됩니다.
 
 > 본 문서는 참고용 번역본입니다. 중국어판과 차이가 있을 경우 중국어판이 우선합니다.
 

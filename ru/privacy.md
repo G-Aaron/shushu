@@ -7,7 +7,7 @@
 > Оператор: Жэньпэн Гао, индивидуальный разработчик
 > Контактный адрес электронной почты: support@evokeself.com
 
-Настоящая политика применяется к семейству приложений Shushu для iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾» (`com.shushu.cn.soul.learn`) и Shushu Soul International (`com.shushu.soul.learn`).
+Настоящая политика применяется к семейству приложений Shushu для iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾» (флагманская версия, `com.shushu.cn.soul.learn`) и Shushu Soul International (`com.shushu.soul.learn`).
 
 ## I. Суть в одном предложении
 

@@ -7,7 +7,7 @@
 > Exploitant : Renpeng Gao, développeur individuel
 > E-mail de contact : support@evokeself.com
 
-La présente politique s'applique à la famille d'applications Shushu sur iOS / iPadOS : « 熟塾·专业版 » (`com.shushu.learn`), « 熟塾 » (`com.shushu.cn.soul.learn`) et « Shushu Soul » internationale (`com.shushu.soul.learn`).
+La présente politique s'applique à la famille d'applications Shushu sur iOS / iPadOS : « 熟塾·专业版 » (`com.shushu.learn`), « 熟塾 » (Flagship, `com.shushu.cn.soul.learn`) et « Shushu Soul » internationale (`com.shushu.soul.learn`).
 
 ## I. En une phrase
 

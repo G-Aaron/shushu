@@ -7,7 +7,7 @@
 > Operator: Renpeng Gao, an individual developer
 > Contact email: support@evokeself.com
 
-This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Consumer "熟塾" / Shushu Soul (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).
+This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Flagship "熟塾" (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).
 
 ## 1. In a Nutshell
 
@@ -19,7 +19,7 @@ This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟�
 |---|---|---|---|
 | Learning data | Skills, cards, review records, incorrect answers, statistics | Provide learning and review features | No by default; once iCloud sync is enabled, stored in your own private iCloud database |
 | Conversation content | The text and images you enter in chat, and the historical excerpts needed to understand the context | Generate replies, automatically create cards | Sent to the model provider only when you sign in and use cloud AI; a copy is kept on the device |
-| Account identifier | Only when using a cloud account (Consumer edition, Sign in with Apple): the anonymous user identifier (sub) returned by Apple sign-in, the email address and name you agree to share, and an optional nickname | Sign-in, cross-device recognition, purchase restoration | Yes, stored on our servers |
+| Account identifier | Only when using a cloud account (Flagship edition, Sign in with Apple): the anonymous user identifier (sub) returned by Apple sign-in, the email address and name you agree to share, and an optional nickname | Sign-in, cross-device recognition, purchase restoration | Yes, stored on our servers |
 | Subscription and credits | Transaction identifiers, subscription status, credit balance | Provide Pro benefits and billing | Yes, stored on our servers; payment is handled by Apple, and we **do not have access to** your payment card information |
 | Device permissions | Notifications, microphone, camera, photo library, files | Reminders, voice input, taking photos / importing materials | Read only as needed and only after you grant permission; the original photo library is not uploaded |
 

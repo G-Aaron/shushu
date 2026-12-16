@@ -7,7 +7,7 @@
 
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*
 
-Esta política se aplica a la familia de apps Shushu en iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾» (`com.shushu.cn.soul.learn`) y «Shushu Soul» internacional (`com.shushu.soul.learn`).
+Esta política se aplica a la familia de apps Shushu en iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾» (Flagship, `com.shushu.cn.soul.learn`) y «Shushu Soul» internacional (`com.shushu.soul.learn`).
 
 ## 一、En una frase
 
