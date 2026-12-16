@@ -1,13 +1,13 @@
 # 熟塾·灵 Privacy Policy
 
-**Effective Date: December 1, 2026 | Version 1.0**
+**Effective Date: December 14, 2026 | Version 1.1**
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
 > Operator: Renpeng Gao (高仁鹏), an individual developer
 > Contact email: support@evokeself.com
 
-This policy applies to the iOS / iPadOS app "熟塾·灵" (English name Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`).
+This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Consumer "熟塾·灵" / Shushu Soul (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).
 
 ## 1. In a Nutshell
 
@@ -19,7 +19,7 @@ This policy applies to the iOS / iPadOS app "熟塾·灵" (English name Shushu S
 |---|---|---|---|
 | Learning data | Skills, cards, review records, incorrect answers, statistics | Provide learning and review features | No by default; once iCloud sync is enabled, stored in your own private iCloud database |
 | Conversation content | The text and images you enter in chat, and the historical excerpts needed to understand the context | Generate replies, automatically create cards | Sent to the model provider only when you sign in and use cloud AI; a copy is kept on the device |
-| Account identifier | The anonymous user identifier (sub) returned by Sign in with Apple, the email address and name you agree to share in the Apple sign-in dialog, and an optional nickname | Sign-in, cross-device recognition, purchase restoration | Yes, stored on our servers |
+| Account identifier | Only when using a cloud account (Consumer edition, Sign in with Apple): the anonymous user identifier (sub) returned by Apple sign-in, the email address and name you agree to share, and an optional nickname | Sign-in, cross-device recognition, purchase restoration | Yes, stored on our servers |
 | Subscription and credits | Transaction identifiers, subscription status, credit balance | Provide Pro benefits and billing | Yes, stored on our servers; payment is handled by Apple, and we **do not have access to** your payment card information |
 | Device permissions | Notifications, microphone, camera, photo library, files | Reminders, voice input, taking photos / importing materials | Read only as needed and only after you grant permission; the original photo library is not uploaded |
 
@@ -32,7 +32,7 @@ This policy applies to the iOS / iPadOS app "熟塾·灵" (English name Shushu S
 3. After the reply is returned, the server **does not write it to a database and does not store the conversation content**, recording only the necessary usage counts (for credit deduction and rate limiting);
 4. The model provider processes the content it receives in accordance with its own privacy policy; we cannot control its retention period, but we do not provide it with your account identifier.
 
-If you do not want content to leave your device, you can choose not to sign in, or use the local small model / offline tutor mode, in which case conversations are completed entirely on the device.
+Two modes exist. ① With cloud credits, the turn's content goes through our server to the model provider (currently DeepSeek). ② With your own API key, the App connects directly to the provider you configured — our server is not involved. On-device processing (Apple Intelligence or local models) never leaves the device. If you do not want content to leave your device, use the local model / offline mode.
 
 ## 4. iCloud Sync (Optional, a Pro Benefit)
 

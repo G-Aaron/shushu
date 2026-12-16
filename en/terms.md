@@ -1,11 +1,11 @@
 # 熟塾·灵 Terms of Service
 
-**Effective Date: December 1, 2026 | Version 1.0**
+**Effective Date: December 14, 2026 | Version 1.1**
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
 ## 1. Scope of the Agreement
-This agreement sets out the terms between you and Renpeng Gao (高仁鹏), an individual developer (hereinafter "we") regarding the "熟塾·灵" application. Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
+This agreement sets out the terms between you and Renpeng Gao (高仁鹏), an individual developer (hereinafter "we") regarding the Shushu app family (Professional "熟塾·专业版", Consumer "熟塾·灵" and International "Shushu Soul"). Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
 
 ## 2. Services
 We provide artificial-intelligence-based learning assistance services, including conversational explanations, automatic generation of memory cards, review scheduling, learning statistics and cross-device sync. The services may be adjusted with version updates.
@@ -16,7 +16,7 @@ We provide artificial-intelligence-based learning assistance services, including
 - You may delete your account in the App at any time.
 
 ## 4. Subscriptions, Credits and Refunds
-- Pro subscriptions and credits are sold through Apple App Store in-app purchase (IAP), at the prices shown on the purchase page;
+- Pro subscriptions (monthly / yearly / lifetime) and cloud credits are sold through Apple App Store in-app purchase (IAP), at the prices shown on the purchase page;
 - Automatic renewal is charged 24 hours before expiry and can be cancelled in iOS "Settings → Apple ID → Subscriptions";
 - Refunds are handled by Apple in accordance with its policies; we have no authority to issue refunds directly;
 - Credits are prepaid virtual benefits; they cannot be withdrawn in cash or transferred.
@@ -42,7 +42,7 @@ If you breach the above, we may restrict features or terminate the service.
 - Third-party materials you import remain the property of their respective rights holders, and you should ensure that you have the right to use them.
 
 ## 8. Free and Paid
-The free version includes local AI, 3 skills, 200 cards and a limited daily cloud quota; Pro benefits are as described on the purchase page. We reserve the right to adjust the free quota and will announce any adjustment in the App beforehand.
+The free version includes on-device AI, 3 skills, 200 cards and a starter balance of cloud credits (top-up via in-app purchase); Pro benefits are as described on the purchase page. We reserve the right to adjust the free quota and will announce any adjustment in the App beforehand.
 
 ## 9. Disclaimer and Limitation of Liability
 - Where the services are unavailable due to network, device or third-party model service interruptions, we will make reasonable efforts to restore them but will not be liable for indirect losses arising therefrom;
@@ -52,7 +52,7 @@ The free version includes local AI, 3 skills, 200 cards and a limited daily clou
 You may stop using the services and delete your account at any time. If we terminate the services, we will give 30 days' notice and allow you a reasonable period to export your data.
 
 ## 11. Dispute Resolution
-The laws of the People's Republic of China apply. Disputes shall first be resolved through negotiation; if negotiation fails, they shall be submitted to the Beijing Arbitration Commission.
+The laws of the People's Republic of China apply. Disputes shall first be resolved through negotiation; if negotiation fails, they shall be submitted to the competent people's court at the defendant's domicile.
 
 ## 12. Contact
 Email: support@evokeself.com
