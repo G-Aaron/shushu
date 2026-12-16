@@ -7,9 +7,14 @@
 <title>持续更新中</title>
 <link rel="stylesheet" href="../style.css">
 <style>
-  .group-title{margin:26px 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted)}
-  .item{padding:12px 0;border-bottom:1px solid var(--line)}
+  .topbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:6px}
+  .lang-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;
+            padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .lang-btn.on{border-color:var(--accent);color:var(--accent);font-weight:600}
+  .item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
   .item:last-child{border-bottom:0}
+  .item .idx{flex:none;width:22px;height:22px;border-radius:50%;background:var(--soft);border:1px solid var(--line);
+             color:var(--muted);font-size:12px;line-height:20px;text-align:center;margin-top:1px}
   .item .t{font-size:16px;font-weight:600;line-height:1.5}
   .item .d{margin-top:2px;color:var(--muted);font-size:14px;line-height:1.6}
   .poll{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--soft);margin-top:12px}
@@ -26,11 +31,21 @@
   .poll-foot{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:var(--muted);font-size:13.5px;flex-wrap:wrap}
   .ok{color:var(--accent)}
   .err{color:#c0392b}
-  @media (prefers-color-scheme:dark){ .err{color:#ff7a7a} }
+  .contact{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:12px}
+  .contact p{margin:0 0 12px;color:var(--muted);font-size:14.5px;line-height:1.7}
+  .mail-btn{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;
+            font-size:14.5px;font-weight:600;text-decoration:none}
+  .mail-btn:hover{text-decoration:none;filter:brightness(1.06)}
+  .mail-addr{display:block;margin-top:10px;color:var(--muted);font-size:13.5px;word-break:break-all}
+  @media (prefers-color-scheme:dark){ .err{color:#ff7a7a} .mail-btn{color:#0e0e10} }
 </style>
 </head>
 <body>
-<main style="padding-top:44px">
+<main style="padding-top:30px">
+  <div class="topbar">
+    <button type="button" class="lang-btn" id="lang-zh">中文</button>
+    <button type="button" class="lang-btn" id="lang-en">EN</button>
+  </div>
   <h1 id="h1"></h1>
   <p class="meta" id="sub"></p>
 
@@ -49,15 +64,26 @@
       <span id="notice" role="status"></span>
     </div>
   </div>
+
+  <h2 id="h-contact"></h2>
+  <div class="contact">
+    <p id="contact-text"></p>
+    <a class="mail-btn" id="mail-btn" href="#"></a>
+    <span class="mail-addr">support@evokeself.com</span>
+  </div>
 </main>
 <footer>© 2026 熟塾 Shushu</footer>
 <script>
 (function () {
+  var LANG_KEY = "shushu-community-lang";
   var qs = new URLSearchParams(location.search);
-  var langParam = (qs.get("lang") || "").toLowerCase();
-  var lang = langParam === "en" ? "en"
-           : langParam === "zh" ? "zh"
-           : ((navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+  var param = (qs.get("lang") || "").toLowerCase();
+  var stored = "";
+  try { stored = localStorage.getItem(LANG_KEY) || ""; } catch (e) {}
+  var detected = param === "en" || param === "zh" ? param
+    : stored === "en" || stored === "zh" ? stored
+    : ((navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+  var lang = detected;
 
   var TEXT = {
     zh: {
@@ -69,7 +95,11 @@
       question: "下一版你最想要什么?",
       total: function (n) { return "共 " + n + " 票"; },
       thanks: "已记下，谢谢你的投票",
-      failed: "没投上，稍后再试"
+      failed: "没投上，稍后再试",
+      contactTitle: "告诉我们你想要什么",
+      contactText: "有想要的新功能？写信给我们。投票里的选项就是从这些来信里挑出来的，也可能直接进入「待开发」。",
+      contactBtn: "写邮件告诉我们",
+      mailSubject: "熟塾功能建议"
     },
     en: {
       title: "Always improving",
@@ -80,35 +110,50 @@
       question: "What do you want most in the next version?",
       total: function (n) { return n + " votes in total"; },
       thanks: "Counted — thanks for voting",
-      failed: "Couldn't save your vote — try again"
+      failed: "Couldn't save your vote — try again",
+      contactTitle: "Tell us what you want",
+      contactText: "Missing a feature? Write to us. The options in the poll are picked from these emails — and a request can also land straight in Up next.",
+      contactBtn: "Email us your idea",
+      mailSubject: "Shushu feature request"
     }
   };
-  var t = TEXT[lang];
-  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
-  document.title = t.title;
-  document.getElementById("h1").textContent = t.title;
-  document.getElementById("sub").textContent = t.sub;
-  document.getElementById("h-progress").textContent = t.progress;
-  document.getElementById("h-next").textContent = t.next;
-  document.getElementById("h-vote").textContent = t.vote;
-  document.getElementById("q").textContent = t.question;
 
-  var ROADMAP = [
-    { status: "progress",
-      zh: ["社区「同窗」批次一", "共建反馈板、路线图、更新日志，App 内嵌入与浏览器访问。"],
-      en: ["Community, round one", "Feedback board, roadmap and changelog, embedded in the app and on the web."] },
-    { status: "next",
-      zh: ["组件上的复习判定", "在桌面组件上直接标记「记得 / 忘了」，不用打开 App。"],
-      en: ["Review right from the widget", "Mark Remembered / Forgot on the home-screen widget without opening the app."] },
-    { status: "next",
-      zh: ["匿名遥测（可选加入）", "了解哪一步让你卡住；默认关闭，设置页自主开启。"],
-      en: ["Optional anonymous telemetry", "See where you get stuck; off by default, opt in from Settings."] },
-    { status: "next",
-      zh: ["TestFlight 公测通道", "内测版先于商店体验到新功能。"],
-      en: ["TestFlight beta channel", "Try new features before they reach the store."] },
-    { status: "next",
-      zh: ["家庭空间跨设备", "家长布置的任务同步到孩子的设备。"],
-      en: ["Family space across devices", "Tasks set by a parent sync to the learner's device."] }
+  // 开发中:任务/计划模块当前最高优先级的五件事(面向用户描述,不写实现)
+  var IN_PROGRESS = [
+    { zh: ["今日页只留一个「今天」", "计划和到期复习合成同一份今日清单，不再两处各说各的。"],
+      en: ["One “today” on the Today page", "Your plan and due reviews become a single list — no more two competing counts."] },
+    { zh: ["从任务一步直达", "点任务上的「开始」直接进入对应的技能或章节去复习、刷题，不用再自己找。"],
+      en: ["One tap into a task", "“Start” on a task takes you straight to that skill or chapter to review or practise."] },
+    { zh: ["跨计划负载与一键重排", "看清未来几周的负担，一键把所有计划重新摊平，随时可撤销。"],
+      en: ["Load across plans, one-tap reschedule", "See the next few weeks at a glance, rebalance everything in one tap — and undo it."] },
+    { zh: ["阶段可编辑", "计划里的阶段能新增、改名、删除和调整目标。"],
+      en: ["Editable plan phases", "Add, rename, remove and re-target the phases inside a plan."] },
+    { zh: ["任务类型更准", "拆解任务时自动分清复习、刷题、阅读，并标好科目与章节。"],
+      en: ["Smarter task types", "Plan breakdowns tell review, practice and reading apart, and tag subject and chapter."] }
+  ];
+
+  // 待开发:剩余未开发的大块,粗粒度优先级排序(前十项)
+  var UP_NEXT = [
+    { zh: ["稳定性与质量看护", "崩溃监控、问题追踪与自动质量评测，让每一版都更放心。"],
+      en: ["Stability & quality guardrails", "Crash reporting, issue tracking and automated quality checks for every release."] },
+    { zh: ["Anki 互操作与回迁", "直接导入 Anki 牌组（含媒体与进度），也能导出回 Anki，学习进度不锁死。"],
+      en: ["Anki import & export", "Bring Anki decks in with media and progress, and export back out — your progress stays yours."] },
+    { zh: ["多端补齐", "小组件上直接判定、锁屏与灵动岛倒计时、快捷指令、Mac 菜单栏速复习。"],
+      en: ["Everywhere you study", "Review from the widget, Live Activity on the Lock Screen, Shortcuts, and a Mac menu-bar quick review."] },
+    { zh: ["断网也不丢", "网络不好时先记下、恢复后自动补上；多设备之间更稳地合并。"],
+      en: ["Works offline too", "Keep going without a connection and sync later; steadier merging across devices."] },
+    { zh: ["自适应课程", "按你的掌握情况自动决定下一步学什么，而不是按固定顺序。"],
+      en: ["Adaptive course path", "The next thing to learn is chosen from what you have actually mastered."] },
+    { zh: ["发音评测与语音报告", "跟读打分、语音学习会话，并汇入每周学习报告。"],
+      en: ["Pronunciation & voice reports", "Speak-and-score practice, voice study sessions, rolled into your weekly report."] },
+    { zh: ["睡眠节律", "结合作息与睡眠数据，把复习安排在更合适的时间。"],
+      en: ["Sleep-aware scheduling", "Use your sleep and routine to put reviews where they fit better."] },
+    { zh: ["变式题防污染", "新出的练习题与已有题查重，避免换汤不换药。"],
+      en: ["No recycled questions", "New practice questions are checked against existing ones, so variants stay genuinely new."] },
+    { zh: ["教师仪表盘与技能包分享", "给老师的一页式学情视图；把技能卡包一键分享给别人。"],
+      en: ["Teacher dashboard & deck sharing", "A one-page view of student progress for teachers, and one-tap sharing of skill decks."] },
+    { zh: ["公测与上架", "TestFlight 公测通道，以及国内应用商店上架准备。"],
+      en: ["Beta & store rollout", "A TestFlight beta channel and preparation for the China app stores."] }
   ];
 
   var POLL = {
@@ -122,70 +167,78 @@
   };
   var NS = "shushu-community";
   var BASE = "https://abacus.jasoncameron.dev";
+  var MAIL = "support@evokeself.com";
+
+  var counts = {};
+  var countsLoaded = false;
+  var busy = false;
+  var rows = [];
+
   function counterKey(opt) { return POLL.id + "-" + opt.key; }
 
-  function renderItems(host, status) {
+  function renderList(hostId, list) {
+    var host = document.getElementById(hostId);
     host.textContent = "";
-    ROADMAP.filter(function (r) { return r.status === status; }).forEach(function (r) {
-      var pair = lang === "zh" ? r.zh : r.en;
+    list.forEach(function (entry, i) {
+      var pair = lang === "zh" ? entry.zh : entry.en;
       var box = document.createElement("div");
       box.className = "item";
+      var idx = document.createElement("div");
+      idx.className = "idx";
+      idx.textContent = String(i + 1);
+      var body = document.createElement("div");
       var ttl = document.createElement("div");
       ttl.className = "t";
       ttl.textContent = pair[0];
       var desc = document.createElement("div");
       desc.className = "d";
       desc.textContent = pair[1];
-      box.appendChild(ttl);
-      box.appendChild(desc);
+      body.appendChild(ttl);
+      body.appendChild(desc);
+      box.appendChild(idx);
+      box.appendChild(body);
       host.appendChild(box);
     });
   }
-  renderItems(document.getElementById("progress"), "progress");
-  renderItems(document.getElementById("next"), "next");
 
-  var counts = {};
-  var busy = false;
-  var optionsHost = document.getElementById("options");
-  var rows = [];
-
-  POLL.options.forEach(function (opt) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "opt";
-    var bar = document.createElement("span");
-    bar.className = "bar";
-    bar.style.width = "0%";
-    var label = document.createElement("span");
-    label.className = "l";
-    label.textContent = lang === "zh" ? opt.zh : opt.en;
-    var num = document.createElement("span");
-    num.className = "n";
-    num.textContent = "—";
-    btn.appendChild(bar);
-    btn.appendChild(label);
-    btn.appendChild(num);
-    btn.addEventListener("click", function () { vote(opt); });
-    optionsHost.appendChild(btn);
-    rows.push({ opt: opt, btn: btn, bar: bar, num: num });
-  });
-
-  function totals() {
-    var sum = 0;
-    POLL.options.forEach(function (o) { sum += counts[o.key] || 0; });
-    return sum;
+  function buildPoll() {
+    var host = document.getElementById("options");
+    host.textContent = "";
+    rows = [];
+    POLL.options.forEach(function (opt) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "opt";
+      var bar = document.createElement("span");
+      bar.className = "bar";
+      bar.style.width = "0%";
+      var label = document.createElement("span");
+      label.className = "l";
+      label.textContent = lang === "zh" ? opt.zh : opt.en;
+      var num = document.createElement("span");
+      num.className = "n";
+      num.textContent = "—";
+      btn.appendChild(bar);
+      btn.appendChild(label);
+      btn.appendChild(num);
+      btn.addEventListener("click", function () { vote(opt); });
+      host.appendChild(btn);
+      rows.push({ opt: opt, btn: btn, bar: bar, num: num });
+    });
   }
 
   function paint() {
-    var total = totals();
+    var t = TEXT[lang];
+    var total = 0;
+    POLL.options.forEach(function (o) { total += counts[o.key] || 0; });
     rows.forEach(function (r) {
       var n = counts[r.opt.key] || 0;
       var pct = total > 0 ? Math.round((n / total) * 100) : 0;
-      r.bar.style.width = pct + "%";
-      r.num.textContent = n + " · " + pct + "%";
+      r.bar.style.width = total > 0 ? pct + "%" : "0%";
+      r.btn.children[1].textContent = lang === "zh" ? r.opt.zh : r.opt.en;
+      r.num.textContent = total > 0 ? (n + " · " + pct + "%") : "—";
     });
-    var totalEl = document.getElementById("total");
-    totalEl.textContent = total > 0 ? t.total(total) : "";
+    document.getElementById("total").textContent = total > 0 ? t.total(total) : "";
   }
 
   function notice(text, isError) {
@@ -194,7 +247,40 @@
     el.className = isError ? "err" : "ok";
   }
 
+  function render() {
+    var t = TEXT[lang];
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    document.title = t.title;
+    document.getElementById("h1").textContent = t.title;
+    document.getElementById("sub").textContent = t.sub;
+    document.getElementById("h-progress").textContent = t.progress;
+    document.getElementById("h-next").textContent = t.next;
+    document.getElementById("h-vote").textContent = t.vote;
+    document.getElementById("q").textContent = t.question;
+    document.getElementById("h-contact").textContent = t.contactTitle;
+    document.getElementById("contact-text").textContent = t.contactText;
+    var mail = document.getElementById("mail-btn");
+    mail.textContent = t.contactBtn;
+    mail.href = "mailto:" + MAIL + "?subject=" + encodeURIComponent(t.mailSubject);
+    document.getElementById("lang-zh").className = "lang-btn" + (lang === "zh" ? " on" : "");
+    document.getElementById("lang-en").className = "lang-btn" + (lang === "en" ? " on" : "");
+
+    renderList("progress", IN_PROGRESS);
+    renderList("next", UP_NEXT);
+    buildPoll();
+    paint();
+    if (!countsLoaded) loadCounts();
+  }
+
+  function setLang(next) {
+    lang = next === "en" ? "en" : "zh";
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    notice("", false);
+    render();
+  }
+
   function loadCounts() {
+    countsLoaded = true;
     POLL.options.forEach(function (opt) {
       fetch(BASE + "/get/" + NS + "/" + counterKey(opt))
         .then(function (r) { return r.ok ? r.json() : null; })
@@ -219,19 +305,22 @@
         if (data && typeof data.value === "number") {
           counts[opt.key] = data.value;
           paint();
-          notice(t.thanks, false);
+          notice(TEXT[lang].thanks, false);
         } else {
-          notice(t.failed, true);
+          notice(TEXT[lang].failed, true);
         }
       })
-      .catch(function () { notice(t.failed, true); })
+      .catch(function () { notice(TEXT[lang].failed, true); })
       .then(function () {
         busy = false;
         rows.forEach(function (r) { r.btn.disabled = false; });
       });
   }
 
-  loadCounts();
+  document.getElementById("lang-zh").addEventListener("click", function () { setLang("zh"); });
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+
+  render();
 })();
 </script>
 </body>
