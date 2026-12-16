@@ -1,13 +1,13 @@
 # 熟塾·灵: Política de privacidad
 
-**Fecha de entrada en vigor: 1 de diciembre de 2026 | Versión 1.0**
+**Fecha de entrada en vigor: 14 de diciembre de 2026 | Versión 1.1**
 
 > Operador: Renpeng Gao (高仁鹏), desarrollador individual
 > Correo electrónico de contacto: support@evokeself.com
 
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*
 
-Esta política se aplica a la aplicación para iOS / iPadOS «熟塾·灵» (nombre en inglés Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`).
+Esta política se aplica a la familia de apps Shushu en iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾·灵» (`com.shushu.cn.soul.learn`) y «Shushu Soul» internacional (`com.shushu.soul.learn`).
 
 ## 一、En una frase
 

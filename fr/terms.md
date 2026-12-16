@@ -2,10 +2,10 @@
 
 > Il s'agit d'une traduction de courtoisie. En cas de divergence, la version chinoise prévaut.
 
-**Date d'entrée en vigueur : 1er décembre 2026 | Version 1.0**
+**Date d'entrée en vigueur : 14 décembre 2026 | Version 1.1**
 
 ## 1. Champ d'application
-Les présentes conditions constituent l'accord conclu entre vous et Renpeng Gao (高仁鹏), développeur individuel (ci-après « nous ») au sujet de l'application « 熟塾·灵 ». Le téléchargement, l'installation ou l'utilisation vaut acceptation des présentes conditions et de la Politique de confidentialité.
+Les présentes conditions constituent l'accord conclu entre vous et Renpeng Gao (高仁鹏), développeur individuel (ci-après « nous ») au sujet de la famille d'applications Shushu (« 熟塾·专业版 », « 熟塾·灵 », « Shushu Soul »). Le téléchargement, l'installation ou l'utilisation vaut acceptation des présentes conditions et de la Politique de confidentialité.
 
 ## 2. Contenu du service
 Nous fournissons un service d'assistance à l'apprentissage fondé sur l'intelligence artificielle, comprenant des explications par dialogue, la génération automatique de cartes de mémorisation, la planification des révisions, des statistiques d'apprentissage et la synchronisation entre appareils. Le service peut être modifié au fil des mises à jour.
@@ -42,7 +42,7 @@ En cas de violation des règles ci-dessus, nous pouvons limiter les fonctionnali
 - Les documents de tiers que vous importez demeurent la propriété de leurs titulaires de droits ; il vous appartient de vous assurer que vous êtes autorisé à les utiliser.
 
 ## 8. Gratuit et payant
-La version gratuite comprend l'IA locale, 3 compétences, 200 cartes et un quota cloud quotidien limité ; les avantages Pro sont ceux décrits sur la page d'achat. Nous nous réservons le droit d'ajuster les quotas gratuits, avec annonce préalable dans l'App.
+La version gratuite comprend l'IA embarquée, 3 compétences, 200 cartes et un solde de crédits cloud (offert aux nouveaux utilisateurs, rechargeable via achat intégré) ; les avantages Pro sont ceux décrits sur la page d'achat. Nous nous réservons le droit d'ajuster les quotas gratuits, avec annonce préalable dans l'App.
 
 ## 9. Exclusions de garantie et limitation de responsabilité
 - En cas d'indisponibilité du service résultant d'une interruption du réseau, de l'appareil ou d'un service de modèle tiers, nous nous efforcerons de rétablir le service, sans assumer les pertes indirectes en découlant ;
@@ -52,7 +52,7 @@ La version gratuite comprend l'IA locale, 3 compétences, 200 cartes et un quota
 Vous pouvez cesser d'utiliser le service et supprimer votre compte à tout moment. En cas de cessation du service, nous publierons une annonce 30 jours à l'avance et vous laisserons un délai raisonnable pour exporter vos données.
 
 ## 11. Règlement des litiges
-Le droit de la République populaire de Chine est applicable. Les litiges sont d'abord réglés à l'amiable ; à défaut d'accord, ils sont soumis à la Commission d'arbitrage de Beijing.
+Le droit de la République populaire de Chine est applicable. Les litiges sont d'abord réglés à l'amiable ; à défaut d'accord, ils sont soumis au tribunal compétent du domicile du défendeur.
 
 ## 12. Coordonnées
 E-mail : support@evokeself.com

@@ -1,11 +1,11 @@
 # 熟塾·灵: Acuerdo de usuario
 
-**Fecha de entrada en vigor: 1 de diciembre de 2026 | Versión 1.0**
+**Fecha de entrada en vigor: 14 de diciembre de 2026 | Versión 1.1**
 
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*
 
 ## 1. Alcance del acuerdo
-Este acuerdo regula la relación entre tú y Renpeng Gao (高仁鹏), desarrollador individual (en adelante, «nosotros») en relación con la aplicación «熟塾·灵». La descarga, instalación o uso implica la aceptación de este acuerdo y de la Política de privacidad.
+Este acuerdo regula la relación entre tú y Renpeng Gao (高仁鹏), desarrollador individual (en adelante, «nosotros») en relación con la familia de aplicaciones Shushu («熟塾·专业版», «熟塾·灵» y «Shushu Soul»). La descarga, instalación o uso implica la aceptación de este acuerdo y de la Política de privacidad.
 
 ## 2. Contenido del servicio
 Prestamos un servicio de apoyo al aprendizaje basado en inteligencia artificial, que incluye explicaciones mediante conversación, generación automática de tarjetas de memoria, programación de repasos, estadísticas de aprendizaje y sincronización entre dispositivos. El servicio podrá ajustarse con las actualizaciones de versión.
@@ -42,7 +42,7 @@ En caso de incumplimiento de las normas anteriores, podremos restringir funciona
 - Los materiales de terceros que importes pertenecen a sus titulares; debes asegurarte de tener derecho a utilizarlos.
 
 ## 8. Versión gratuita y de pago
-La versión gratuita incluye IA local, 3 habilidades, 200 tarjetas y una cuota diaria limitada de uso en la nube; los beneficios Pro se rigen por lo indicado en la página de compra. Nos reservamos el derecho a modificar la cuota gratuita, anunciándolo en la App con antelación.
+La versión gratuita incluye IA en el dispositivo, 3 habilidades, 200 tarjetas y un saldo de créditos en la nube (de regalo para nuevos usuarios, ampliable con compras dentro de la app); los beneficios Pro se rigen por lo indicado en la página de compra. Nos reservamos el derecho a modificar la cuota gratuita, anunciándolo en la App con antelación.
 
 ## 9. Exención y limitación de responsabilidad
 - En caso de indisponibilidad del servicio por interrupciones de la red, del dispositivo o de servicios de modelos de terceros, haremos lo posible por restablecerlo, pero no asumiremos las pérdidas indirectas que de ello se deriven;
@@ -52,7 +52,7 @@ La versión gratuita incluye IA local, 3 habilidades, 200 tarjetas y una cuota d
 Puedes dejar de utilizar el servicio y eliminar tu cuenta en cualquier momento. Si nosotros terminamos el servicio, lo anunciaremos con 30 días de antelación y te daremos un plazo razonable para exportar tus datos.
 
 ## 11. Resolución de controversias
-Se aplica la legislación de la República Popular China. Las controversias se resolverán primero mediante negociación; de no alcanzarse un acuerdo, se someterán a la Comisión de Arbitraje de Beijing.
+Se aplica la legislación de la República Popular China. Las controversias se resolverán primero mediante negociación; de no alcanzarse un acuerdo, se someterán al tribunal competente del domicilio del demandado.
 
 ## 12. Datos de contacto
 Correo electrónico: support@evokeself.com

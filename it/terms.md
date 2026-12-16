@@ -1,12 +1,12 @@
 # Shushu Soul (熟塾·灵) — Termini di servizio
 
-**Data di efficacia: 1 dicembre 2026 | Versione 1.0**
+**Data di efficacia: 14 dicembre 2026 | Versione 1.1**
 
 *Questa è una traduzione di cortesia. In caso di conflitto, prevale la versione cinese.*
 
 ## 1. Ambito
 
-I presenti termini regolano il rapporto tra Lei e Renpeng Gao (高仁鹏), sviluppatore individuale («noi») relativamente all'app «Shushu Soul» (熟塾·灵). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
+I presenti termini regolano il rapporto tra Lei e Renpeng Gao (高仁鹏), sviluppatore individuale («noi») relativamente alla famiglia di app Shushu («熟塾·专业版», «熟塾·灵», «Shushu Soul»). Il download, l'installazione o l'uso implicano l'accettazione dei presenti termini e dell'Informativa sulla privacy.
 
 ## 2. Servizi
 
@@ -50,7 +50,7 @@ In caso di violazione possiamo limitare le funzioni o terminare il servizio.
 
 ## 8. Gratuito e a pagamento
 
-La versione gratuita include AI locale, 3 competenze, 200 schede e una quota cloud giornaliera limitata; i vantaggi Pro sono quelli descritti nella pagina di acquisto. Ci riserviamo il diritto di modificare le quote gratuite, dandone comunicazione in-App prima della modifica.
+La versione gratuita include AI on-device, 3 competenze, 200 schede e un saldo di crediti cloud (in omaggio ai nuovi utenti, ricaricabile con acquisti in-app); i vantaggi Pro sono quelli descritti nella pagina di acquisto. Ci riserviamo il diritto di modificare le quote gratuite, dandone comunicazione in-App prima della modifica.
 
 ## 9. Esclusione e limitazione di responsabilità
 
@@ -63,7 +63,7 @@ Può smettere di utilizzare il servizio e cancellare l'account in qualsiasi mome
 
 ## 11. Risoluzione delle controversie
 
-Si applica il diritto della Repubblica Popolare Cinese. Le controversie saranno dapprima oggetto di trattativa; in caso di mancato accordo, saranno sottoposte alla Beijing Arbitration Commission.
+Si applica il diritto della Repubblica Popolare Cinese. Le controversie saranno dapprima oggetto di trattativa; in caso di mancato accordo, saranno sottoposte al tribunale competente del domicilio del convenuto.
 
 ## 12. Contatti
 

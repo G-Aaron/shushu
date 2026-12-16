@@ -1,12 +1,12 @@
 # Nutzungsbedingungen · 熟塾·灵
 
-**Inkrafttreten: 1. Dezember 2026｜Version 1.0**
+**Inkrafttreten: 14. Dezember 2026｜Version 1.1**
 
 *Dies ist eine Übersetzung aus Höflichkeit. Bei Abweichungen ist die chinesische Fassung maßgeblich.*
 
 ## 1. Geltungsbereich
 
-Diese Vereinbarung regelt das Verhältnis zwischen Ihnen und der Renpeng Gao (高仁鹏), Einzelentwickler (nachfolgend „wir") in Bezug auf die App „熟塾·灵". Mit dem Herunterladen, Installieren oder Nutzen erklären Sie sich mit dieser Vereinbarung und der Datenschutzerklärung einverstanden.
+Diese Vereinbarung regelt das Verhältnis zwischen Ihnen und der Renpeng Gao (高仁鹏), Einzelentwickler (nachfolgend „wir") in Bezug auf die Shushu-App-Familie („熟塾·专业版", „熟塾·灵", „Shushu Soul"). Mit dem Herunterladen, Installieren oder Nutzen erklären Sie sich mit dieser Vereinbarung und der Datenschutzerklärung einverstanden.
 
 ## 2. Leistungsumfang
 
@@ -51,7 +51,7 @@ Bei Verstößen gegen diese Regeln können wir Funktionen einschränken oder den
 
 ## 8. Kostenlose und kostenpflichtige Nutzung
 
-Die kostenlose Version umfasst lokale KI, 3 Skills, 200 Karten und ein täglich begrenztes Cloud-Kontingent; für die Pro-Leistungen gilt die Beschreibung auf der Kaufseite. Wir behalten uns das Recht vor, das kostenlose Kontingent anzupassen; Änderungen werden vorab in der App angekündigt.
+Die kostenlose Version umfasst geräteinterne KI, 3 Skills, 200 Karten und ein Cloud-Punkteguthaben (Startguthaben, per In-App-Kauf aufladbar); für die Pro-Leistungen gilt die Beschreibung auf der Kaufseite. Wir behalten uns das Recht vor, das kostenlose Kontingent anzupassen; Änderungen werden vorab in der App angekündigt.
 
 ## 9. Haftungsausschluss und Haftungsbeschränkung
 
@@ -64,7 +64,7 @@ Sie können die Nutzung jederzeit einstellen und Ihr Konto löschen. Beenden wir
 
 ## 11. Streitbeilegung
 
-Es gilt das Recht der Volksrepublik China. Streitigkeiten werden zunächst gütlich verhandelt; kommt keine Einigung zustande, werden sie dem Schiedskommission Peking zur Entscheidung vorgelegt.
+Es gilt das Recht der Volksrepublik China. Streitigkeiten werden zunächst gütlich verhandelt; kommt keine Einigung zustande, werden sie dem zuständigen Gericht am Wohnsitz des Beklagten vorgelegt.
 
 ## 12. Kontakt
 

@@ -1,11 +1,11 @@
 # Termos de Serviço — 熟塾·灵 (Shushu Soul)
 
-**Data de vigência: 1º de dezembro de 2026 | Versão 1.0**
+**Data de vigência: 14 de dezembro de 2026 | Versão 1.1**
 
 > Esta é uma tradução de cortesia. Em caso de conflito, prevalece a versão em chinês.
 
 ## 1. Escopo do contrato
-Este contrato é o acordo entre você e Renpeng Gao (高仁鹏), desenvolvedor individual (doravante "nós") a respeito do aplicativo「熟塾·灵」. O download, a instalação ou o uso implicam concordância com este contrato e com a Política de Privacidade.
+Este contrato é o acordo entre você e Renpeng Gao (高仁鹏), desenvolvedor individual (doravante "nós") a respeito da família de aplicativos Shushu («熟塾·专业版», «熟塾·灵», «Shushu Soul»). O download, a instalação ou o uso implicam concordância com este contrato e com a Política de Privacidade.
 
 ## 2. Conteúdo do serviço
 Prestamos serviços de apoio à aprendizagem baseados em inteligência artificial, incluindo explicações por conversa, geração automática de cartões de memória, agendamento de revisões, estatísticas de aprendizagem e sincronização entre dispositivos. O serviço pode ser ajustado com as atualizações de versão.
@@ -42,7 +42,7 @@ Em caso de violação das regras acima, podemos restringir funcionalidades ou en
 - Os materiais de terceiros que você importa pertencem aos respectivos titulares, e você deve assegurar que tem o direito de usá-los.
 
 ## 8. Gratuito e pago
-A versão gratuita inclui IA local, 3 habilidades, 200 cartões e uma cota diária limitada de nuvem; os benefícios Pro são os descritos na página de compra. Reservamo-nos o direito de ajustar a cota gratuita, com comunicação no App antes do ajuste.
+A versão gratuita inclui IA no dispositivo, 3 habilidades, 200 cartões e um saldo de créditos na nuvem (oferecido a novos usuários, recarregável via compra no app); os benefícios Pro são os descritos na página de compra. Reservamo-nos o direito de ajustar a cota gratuita, com comunicação no App antes do ajuste.
 
 ## 9. Isenção e limitação de responsabilidade
 - Em caso de indisponibilidade do serviço por interrupção de rede, do dispositivo ou de serviços de modelos de terceiros, envidaremos esforços para restabelecê-lo, mas não respondemos por perdas indiretas decorrentes disso;
@@ -52,7 +52,7 @@ A versão gratuita inclui IA local, 3 habilidades, 200 cartões e uma cota diár
 Você pode cessar o uso e excluir a conta a qualquer momento. Ao encerrar o serviço, comunicaremos com 30 dias de antecedência e concederemos a você um prazo razoável para exportar seus dados.
 
 ## 11. Resolução de controvérsias
-Aplica-se a legislação da República Popular da China. As controvérsias serão primeiro objeto de negociação; não havendo acordo, serão submetidas a Comissão de Arbitragem de Pequim.
+Aplica-se a legislação da República Popular da China. As controvérsias serão primeiro objeto de negociação; não havendo acordo, serão submetidas ao tribunal competente do domicílio do réu.
 
 ## 12. Contato
 E-mail: support@evokeself.com

@@ -1,11 +1,11 @@
 # 熟塾·灵 개인정보 처리방침
 
-**시행일: 2026년 12월 1일｜버전 1.0**
+**시행일: 2026년 12월 14일｜버전 1.1**
 
 > 운영자: 가오런펑(高仁鹏, 개인 개발자)
 > 문의 이메일: support@evokeself.com
 
-본 방침은 iOS / iPadOS 앱 「熟塾·灵」(영문명 Shushu Soul, Bundle ID `com.shushu.cn.soul.learn`)에 적용됩니다.
+본 방침은 iOS / iPadOS의 「熟塾」 시리즈(프로 「熟塾·专业版」 `com.shushu.learn`, 「熟塾·灵」 `com.shushu.cn.soul.learn`, 해외 Shushu Soul `com.shushu.soul.learn`)에 적용됩니다.
 
 > 본 문서는 참고용 번역본입니다. 중국어판과 차이가 있을 경우 중국어판이 우선합니다.
 

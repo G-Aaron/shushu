@@ -1,11 +1,11 @@
 # Shushu Soul (熟塾·灵) — Informativa sulla privacy
 
-**Data di efficacia: 1 dicembre 2026 | Versione 1.0**
+**Data di efficacia: 14 dicembre 2026 | Versione 1.1**
 
 > Titolare del trattamento: Renpeng Gao (高仁鹏), sviluppatore individuale
 > Email di contatto: support@evokeself.com
 
-La presente informativa si applica all'app iOS/iPadOS «Shushu Soul» (熟塾·灵) (Bundle ID `com.shushu.cn.soul.learn`).
+La presente informativa si applica alla famiglia di app Shushu su iOS/iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾·灵» (`com.shushu.cn.soul.learn`) e «Shushu Soul» internazionale (`com.shushu.soul.learn`).
 
 *Questa è una traduzione di cortesia. In caso di conflitto, prevale la versione cinese.*
 
