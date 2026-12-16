@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>持续更新中</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .group-title{margin:26px 0 8px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted)}
+  .item{padding:12px 0;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:0}
+  .item .t{font-size:16px;font-weight:600;line-height:1.5}
+  .item .d{margin-top:2px;color:var(--muted);font-size:14px;line-height:1.6}
+  .poll{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--soft);margin-top:12px}
+  .poll .q{font-size:15.5px;font-weight:600;margin-bottom:10px}
+  .opt{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;
+       min-height:46px;padding:0 14px;margin-top:8px;border:1px solid var(--line);border-radius:10px;
+       background:var(--bg);color:var(--fg);font:inherit;text-align:left;cursor:pointer;overflow:hidden}
+  .opt:hover{border-color:var(--accent)}
+  .opt:disabled{opacity:.72;cursor:default}
+  .bar{position:absolute;left:0;top:0;bottom:0;background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:9px;transition:width .25s ease}
+  .opt .l,.opt .n{position:relative}
+  .opt .l{font-size:15px;line-height:1.4}
+  .opt .n{flex:none;color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums}
+  .poll-foot{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:var(--muted);font-size:13.5px;flex-wrap:wrap}
+  .ok{color:var(--accent)}
+  .err{color:#c0392b}
+  @media (prefers-color-scheme:dark){ .err{color:#ff7a7a} }
+</style>
+</head>
+<body>
+<main style="padding-top:44px">
+  <h1 id="h1"></h1>
+  <p class="meta" id="sub"></p>
+
+  <h2 id="h-progress"></h2>
+  <div id="progress"></div>
+
+  <h2 id="h-next"></h2>
+  <div id="next"></div>
+
+  <h2 id="h-vote"></h2>
+  <div class="poll">
+    <div class="q" id="q"></div>
+    <div id="options"></div>
+    <div class="poll-foot">
+      <span id="total"></span>
+      <span id="notice" role="status"></span>
+    </div>
+  </div>
+</main>
+<footer>© 2026 熟塾 Shushu</footer>
+<script>
+(function () {
+  var qs = new URLSearchParams(location.search);
+  var langParam = (qs.get("lang") || "").toLowerCase();
+  var lang = langParam === "en" ? "en"
+           : langParam === "zh" ? "zh"
+           : ((navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en");
+
+  var TEXT = {
+    zh: {
+      title: "持续更新中",
+      sub: "熟塾正在做什么，接下来做什么。",
+      progress: "开发中",
+      next: "待开发",
+      vote: "功能投票",
+      question: "下一版你最想要什么?",
+      total: function (n) { return "共 " + n + " 票"; },
+      thanks: "已记下，谢谢你的投票",
+      failed: "没投上，稍后再试"
+    },
+    en: {
+      title: "Always improving",
+      sub: "What Shushu is building now, and what comes next.",
+      progress: "In progress",
+      next: "Up next",
+      vote: "Feature vote",
+      question: "What do you want most in the next version?",
+      total: function (n) { return n + " votes in total"; },
+      thanks: "Counted — thanks for voting",
+      failed: "Couldn't save your vote — try again"
+    }
+  };
+  var t = TEXT[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  document.title = t.title;
+  document.getElementById("h1").textContent = t.title;
+  document.getElementById("sub").textContent = t.sub;
+  document.getElementById("h-progress").textContent = t.progress;
+  document.getElementById("h-next").textContent = t.next;
+  document.getElementById("h-vote").textContent = t.vote;
+  document.getElementById("q").textContent = t.question;
+
+  var ROADMAP = [
+    { status: "progress",
+      zh: ["社区「同窗」批次一", "共建反馈板、路线图、更新日志，App 内嵌入与浏览器访问。"],
+      en: ["Community, round one", "Feedback board, roadmap and changelog, embedded in the app and on the web."] },
+    { status: "next",
+      zh: ["组件上的复习判定", "在桌面组件上直接标记「记得 / 忘了」，不用打开 App。"],
+      en: ["Review right from the widget", "Mark Remembered / Forgot on the home-screen widget without opening the app."] },
+    { status: "next",
+      zh: ["匿名遥测（可选加入）", "了解哪一步让你卡住；默认关闭，设置页自主开启。"],
+      en: ["Optional anonymous telemetry", "See where you get stuck; off by default, opt in from Settings."] },
+    { status: "next",
+      zh: ["TestFlight 公测通道", "内测版先于商店体验到新功能。"],
+      en: ["TestFlight beta channel", "Try new features before they reach the store."] },
+    { status: "next",
+      zh: ["家庭空间跨设备", "家长布置的任务同步到孩子的设备。"],
+      en: ["Family space across devices", "Tasks set by a parent sync to the learner's device."] }
+  ];
+
+  var POLL = {
+    id: "shushu-next-2026",
+    options: [
+      { key: "review-plan", zh: "复习计划更聪明", en: "Smarter review planning" },
+      { key: "more-quiz", zh: "更多真题与题型", en: "More past papers and question types" },
+      { key: "ai-answers", zh: "AI 答疑更准", en: "More accurate AI answers" },
+      { key: "skill-plaza", zh: "技能广场更多卡包", en: "More decks in the skill plaza" }
+    ]
+  };
+  var NS = "shushu-community";
+  var BASE = "https://abacus.jasoncameron.dev";
+  function counterKey(opt) { return POLL.id + "-" + opt.key; }
+
+  function renderItems(host, status) {
+    host.textContent = "";
+    ROADMAP.filter(function (r) { return r.status === status; }).forEach(function (r) {
+      var pair = lang === "zh" ? r.zh : r.en;
+      var box = document.createElement("div");
+      box.className = "item";
+      var ttl = document.createElement("div");
+      ttl.className = "t";
+      ttl.textContent = pair[0];
+      var desc = document.createElement("div");
+      desc.className = "d";
+      desc.textContent = pair[1];
+      box.appendChild(ttl);
+      box.appendChild(desc);
+      host.appendChild(box);
+    });
+  }
+  renderItems(document.getElementById("progress"), "progress");
+  renderItems(document.getElementById("next"), "next");
+
+  var counts = {};
+  var busy = false;
+  var optionsHost = document.getElementById("options");
+  var rows = [];
+
+  POLL.options.forEach(function (opt) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt";
+    var bar = document.createElement("span");
+    bar.className = "bar";
+    bar.style.width = "0%";
+    var label = document.createElement("span");
+    label.className = "l";
+    label.textContent = lang === "zh" ? opt.zh : opt.en;
+    var num = document.createElement("span");
+    num.className = "n";
+    num.textContent = "—";
+    btn.appendChild(bar);
+    btn.appendChild(label);
+    btn.appendChild(num);
+    btn.addEventListener("click", function () { vote(opt); });
+    optionsHost.appendChild(btn);
+    rows.push({ opt: opt, btn: btn, bar: bar, num: num });
+  });
+
+  function totals() {
+    var sum = 0;
+    POLL.options.forEach(function (o) { sum += counts[o.key] || 0; });
+    return sum;
+  }
+
+  function paint() {
+    var total = totals();
+    rows.forEach(function (r) {
+      var n = counts[r.opt.key] || 0;
+      var pct = total > 0 ? Math.round((n / total) * 100) : 0;
+      r.bar.style.width = pct + "%";
+      r.num.textContent = n + " · " + pct + "%";
+    });
+    var totalEl = document.getElementById("total");
+    totalEl.textContent = total > 0 ? t.total(total) : "";
+  }
+
+  function notice(text, isError) {
+    var el = document.getElementById("notice");
+    el.textContent = text || "";
+    el.className = isError ? "err" : "ok";
+  }
+
+  function loadCounts() {
+    POLL.options.forEach(function (opt) {
+      fetch(BASE + "/get/" + NS + "/" + counterKey(opt))
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && typeof data.value === "number") {
+            counts[opt.key] = data.value;
+            paint();
+          }
+        })
+        .catch(function () {});
+    });
+  }
+
+  function vote(opt) {
+    if (busy) return;
+    busy = true;
+    rows.forEach(function (r) { r.btn.disabled = true; });
+    notice("", false);
+    fetch(BASE + "/hit/" + NS + "/" + counterKey(opt))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && typeof data.value === "number") {
+          counts[opt.key] = data.value;
+          paint();
+          notice(t.thanks, false);
+        } else {
+          notice(t.failed, true);
+        }
+      })
+      .catch(function () { notice(t.failed, true); })
+      .then(function () {
+        busy = false;
+        rows.forEach(function (r) { r.btn.disabled = false; });
+      });
+  }
+
+  loadCounts();
+})();
+</script>
+</body>
+</html>
