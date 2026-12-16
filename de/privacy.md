@@ -1,4 +1,4 @@
-# Datenschutzerklärung · 熟塾·灵
+# Datenschutzerklärung · 熟塾
 
 **Inkrafttreten: 14. Dezember 2026｜Version 1.1**
 
@@ -7,7 +7,7 @@
 > Betreiber: Renpeng Gao (高仁鹏), Einzelentwickler
 > Kontakt-E-Mail: support@evokeself.com
 
-Diese Erklärung gilt für die Shushu-App-Familie auf iOS/iPadOS: „熟塾·专业版" (`com.shushu.learn`), „熟塾·灵" (`com.shushu.cn.soul.learn`) und „Shushu Soul" international (`com.shushu.soul.learn`).
+Diese Erklärung gilt für die Shushu-App-Familie auf iOS/iPadOS: „熟塾·专业版" (`com.shushu.learn`), „熟塾" (`com.shushu.cn.soul.learn`) und „Shushu Soul" international (`com.shushu.soul.learn`).
 
 ## I. In einem Satz
 

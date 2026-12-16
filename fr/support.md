@@ -1,4 +1,4 @@
-# Assistance et aide 熟塾·灵
+# Assistance et aide 熟塾
 
 > Il s'agit d'une traduction de courtoisie. En cas de divergence, la version chinoise prévaut.
 
@@ -25,7 +25,7 @@ Compétences et cartes illimitées, synchronisation iCloud entre appareils, ains
 Activez la synchronisation iCloud (Pro) pour restaurer vos données sur un autre appareil ; à défaut, exportez-les d'abord sur l'ancien appareil, puis importez-les sur le nouveau.
 
 **6. Comment résilier l'abonnement ?**
-iOS « Réglages → Apple ID → Abonnements → 熟塾·灵 → Résilier ». Après résiliation, aucun débit n'est effectué à l'échéance et les avantages de la période déjà payée restent disponibles.
+iOS « Réglages → Apple ID → Abonnements → 熟塾 → Résilier ». Après résiliation, aucun débit n'est effectué à l'échéance et les avantages de la période déjà payée restent disponibles.
 
 **7. Comment supprimer mon compte ?**
 « Réglages → Compte et abonnement → Supprimer le compte ». La suppression efface le compte côté serveur, les points et l'historique d'abonnement, et révoque l'autorisation Apple ; **les données d'apprentissage locales ne sont pas supprimées** ; si vous souhaitez les effacer, effectuez une opération distincte.

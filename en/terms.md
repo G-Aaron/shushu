@@ -1,11 +1,11 @@
-# 熟塾·灵 Terms of Service
+# 熟塾 Terms of Service
 
 **Effective Date: December 14, 2026 | Version 1.1**
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
 ## 1. Scope of the Agreement
-This agreement sets out the terms between you and Renpeng Gao (高仁鹏), an individual developer (hereinafter "we") regarding the Shushu app family (Professional "熟塾·专业版", Consumer "熟塾·灵" and International "Shushu Soul"). Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
+This agreement sets out the terms between you and Renpeng Gao (高仁鹏), an individual developer (hereinafter "we") regarding the Shushu app family (Professional "熟塾·专业版", Consumer "熟塾" and International "Shushu Soul"). Downloading, installing or using the App constitutes acceptance of this agreement and of the Privacy Policy.
 
 ## 2. Services
 We provide artificial-intelligence-based learning assistance services, including conversational explanations, automatic generation of memory cards, review scheduling, learning statistics and cross-device sync. The services may be adjusted with version updates.

@@ -1,4 +1,4 @@
-# 熟塾·灵 Privacy Policy
+# 熟塾 Privacy Policy
 
 **Effective Date: December 14, 2026 | Version 1.1**
 
@@ -7,7 +7,7 @@
 > Operator: Renpeng Gao (高仁鹏), an individual developer
 > Contact email: support@evokeself.com
 
-This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Consumer "熟塾·灵" / Shushu Soul (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).
+This policy applies to the Shushu app family on iOS / iPadOS: Professional "熟塾·专业版" (Bundle ID `com.shushu.learn`), Consumer "熟塾" / Shushu Soul (Bundle ID `com.shushu.cn.soul.learn`) and International Shushu Soul (Bundle ID `com.shushu.soul.learn`).
 
 ## 1. In a Nutshell
 

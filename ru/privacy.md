@@ -1,4 +1,4 @@
-# 熟塾·灵 (Shushu Soul) — Политика конфиденциальности
+# 熟塾 (Shushu Soul) — Политика конфиденциальности
 
 *Это перевод для удобства. В случае расхождений преимущественную силу имеет китайская версия.*
 
@@ -7,7 +7,7 @@
 > Оператор: Жэньпэн Гао (高仁鹏), индивидуальный разработчик
 > Контактный адрес электронной почты: support@evokeself.com
 
-Настоящая политика применяется к семейству приложений Shushu для iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾·灵» (`com.shushu.cn.soul.learn`) и Shushu Soul International (`com.shushu.soul.learn`).
+Настоящая политика применяется к семейству приложений Shushu для iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`), «熟塾» (`com.shushu.cn.soul.learn`) и Shushu Soul International (`com.shushu.soul.learn`).
 
 ## I. Суть в одном предложении
 

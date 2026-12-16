@@ -1,4 +1,4 @@
-# سياسة خصوصية 熟塾·灵
+# سياسة خصوصية 熟塾
 
 **تاريخ السريان: 14 ديسمبر 2026 | الإصدار 1.1**
 
@@ -7,7 +7,7 @@
 > الجهة المشغّلة: رينبنغ قاو (高仁鹏)، مطوّر فردي
 > البريد الإلكتروني للتواصل: support@evokeself.com
 
-تنطبق هذه السياسة على عائلة تطبيقات Shushu على iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`)، «熟塾·灵» (`com.shushu.cn.soul.learn`)، وShushu Soul الدولية (`com.shushu.soul.learn`).
+تنطبق هذه السياسة على عائلة تطبيقات Shushu على iOS / iPadOS: «熟塾·专业版» (`com.shushu.learn`)، «熟塾» (`com.shushu.cn.soul.learn`)، وShushu Soul الدولية (`com.shushu.soul.learn`).
 
 ## أولاً: شرح في سطر واحد
 

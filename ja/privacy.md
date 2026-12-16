@@ -1,4 +1,4 @@
-# 熟塾·灵 プライバシーポリシー
+# 熟塾 プライバシーポリシー
 
 **発効日：2026年12月14日｜バージョン1.1**
 
@@ -7,7 +7,7 @@
 
 本書は参考訳です。中国語版との間に相違がある場合は、中国語版が優先します。
 
-本ポリシーは、iOS / iPadOS の「熟塾」シリーズ（プロ版「熟塾·专业版」 `com.shushu.learn`、消費版「熟塾·灵」 `com.shushu.cn.soul.learn`、海外版 Shushu Soul `com.shushu.soul.learn`）に適用されます。
+本ポリシーは、iOS / iPadOS の「熟塾」シリーズ（プロ版「熟塾·专业版」 `com.shushu.learn`、消費版「熟塾」 `com.shushu.cn.soul.learn`、海外版 Shushu Soul `com.shushu.soul.learn`）に適用されます。
 
 ## 一、ひとことで言うと
 

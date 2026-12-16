@@ -1,4 +1,4 @@
-# 熟塾·灵 Support and Help
+# 熟塾 Support and Help
 
 *This is a convenience translation. If there is any conflict, the Chinese version prevails.*
 
@@ -25,7 +25,7 @@ Unlimited skills and cards, iCloud cross-device sync, and eligibility to use clo
 With iCloud sync enabled (Pro) you can restore across devices; if it is not enabled, first "Export" on the old device and then import on the new one.
 
 **6. How do I cancel my subscription?**
-iOS "Settings → Apple ID → Subscriptions → 熟塾·灵 → Cancel". After cancelling, no further charges are made at expiry, and the benefits for the period already paid remain available.
+iOS "Settings → Apple ID → Subscriptions → 熟塾 → Cancel". After cancelling, no further charges are made at expiry, and the benefits for the period already paid remain available.
 
 **7. How do I delete my account?**
 "Settings → Account and Membership → Delete Account". Deletion removes the server-side account, credits and subscription records and revokes the Apple authorization; **learning data on the device will not be deleted**, so please take separate action if you wish to clear it.

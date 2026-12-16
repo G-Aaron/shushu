@@ -1,4 +1,4 @@
-# 熟塾·灵: Soporte y ayuda
+# 熟塾: Soporte y ayuda
 
 *Esta es una traducción de cortesía. En caso de conflicto, prevalece la versión en chino.*
 
@@ -25,7 +25,7 @@ Habilidades y tarjetas ilimitadas, sincronización entre dispositivos con iCloud
 Si activas la sincronización con iCloud (Pro), puedes recuperarlos en otro dispositivo; si no está activada, primero «exporta» los datos en el dispositivo antiguo y luego impórtalos en el nuevo.
 
 **6. ¿Cómo cancelo la suscripción?**
-iOS: «Ajustes → Apple ID → Suscripciones → 熟塾·灵 → Cancelar». Tras la cancelación no se volverá a cobrar al llegar el vencimiento y podrás seguir utilizando los beneficios del periodo ya pagado.
+iOS: «Ajustes → Apple ID → Suscripciones → 熟塾 → Cancelar». Tras la cancelación no se volverá a cobrar al llegar el vencimiento y podrás seguir utilizando los beneficios del periodo ya pagado.
 
 **7. ¿Cómo elimino mi cuenta?**
 «Ajustes → Cuenta y suscripción → Eliminar cuenta». La eliminación suprime la cuenta del servidor, los créditos y el historial de suscripciones, y revoca la autorización de Apple; **los datos de aprendizaje del dispositivo no se eliminan**; si deseas borrarlos, deberás hacerlo por separado.

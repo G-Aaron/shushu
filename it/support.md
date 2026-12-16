@@ -1,4 +1,4 @@
-# Shushu Soul (熟塾·灵) — Supporto
+# Shushu Soul (熟塾) — Supporto
 
 *Questa è una traduzione di cortesia. In caso di conflitto, prevale la versione cinese.*
 

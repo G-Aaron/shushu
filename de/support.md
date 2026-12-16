@@ -1,4 +1,4 @@
-# Support und Hilfe · 熟塾·灵
+# Support und Hilfe · 熟塾
 
 *Dies ist eine Übersetzung aus Höflichkeit. Bei Abweichungen ist die chinesische Fassung maßgeblich.*
 
@@ -26,7 +26,7 @@ Unbegrenzte Skills und Karten, iCloud-Synchronisierung zwischen Geräten sowie d
 Mit aktivierter iCloud-Synchronisierung (Pro) können Sie die Daten geräteübergreifend wiederherstellen; ohne Synchronisierung exportieren Sie die Daten bitte zuerst auf dem alten Gerät und importieren sie auf dem neuen.
 
 **6. Wie kündige ich mein Abonnement?**
-iOS „Einstellungen → Apple-ID → Abonnements → 熟塾·灵 → Kündigen". Nach der Kündigung erfolgt zum Laufzeitende keine weitere Abbuchung; die Leistungen des bereits bezahlten Zeitraums bleiben nutzbar.
+iOS „Einstellungen → Apple-ID → Abonnements → 熟塾 → Kündigen". Nach der Kündigung erfolgt zum Laufzeitende keine weitere Abbuchung; die Leistungen des bereits bezahlten Zeitraums bleiben nutzbar.
 
 **7. Wie lösche ich mein Konto?**
 „Einstellungen → Konto & Mitgliedschaft → Konto löschen". Die Löschung entfernt das Serverkonto, die Punkte und die Abonnementdaten und widerruft die Apple-Autorisierung; **die lokalen Lerndaten werden nicht gelöscht** – wenn Sie diese entfernen möchten, tun Sie dies bitte gesondert.
