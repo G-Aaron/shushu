@@ -7,70 +7,202 @@
 <title>持续更新中</title>
 <link rel="stylesheet" href="../style.css">
 <style>
-  .topbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:6px}
-  .lang-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;
-            padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
-  .lang-btn.on{border-color:var(--accent);color:var(--accent);font-weight:600}
-  .item{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
-  .item:last-child{border-bottom:0}
-  .item .idx{flex:none;width:22px;height:22px;border-radius:50%;background:var(--soft);border:1px solid var(--line);
-             color:var(--muted);font-size:12px;line-height:20px;text-align:center;margin-top:1px}
-  .item .t{font-size:16px;font-weight:600;line-height:1.5}
-  .item .d{margin-top:2px;color:var(--muted);font-size:14px;line-height:1.6}
-  .poll{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--soft);margin-top:12px}
-  .poll .q{font-size:15.5px;font-weight:600;margin-bottom:10px}
-  .opt{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;
-       min-height:46px;padding:0 14px;margin-top:8px;border:1px solid var(--line);border-radius:10px;
-       background:var(--bg);color:var(--fg);font:inherit;text-align:left;cursor:pointer;overflow:hidden}
-  .opt:hover{border-color:var(--accent)}
-  .opt:disabled{opacity:.72;cursor:default}
-  .bar{position:absolute;left:0;top:0;bottom:0;background:color-mix(in srgb,var(--accent) 14%,transparent);border-radius:9px;transition:width .25s ease}
+  :root{
+    --bg:#fff; --fg:#1d1d1f; --muted:#6e6e73; --soft:#f5f5f7; --soft-hover:#ebebee;
+    --line:rgba(0,0,0,.09); --accent:#0071e3; --accent-soft:rgba(0,113,227,.09);
+    --err:#c0392b;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#000; --fg:#f5f5f7; --muted:#98989d; --soft:#1d1d1f; --soft-hover:#29292b;
+      --line:rgba(255,255,255,.12); --accent:#2997ff; --accent-soft:rgba(41,151,255,.16);
+      --err:#ff6961;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:400 17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",
+         "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    text-rendering:optimizeLegibility;
+  }
+  .page{max-width:700px; margin:0 auto; padding:0 28px 40px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding-top:36px}
+  .topline{display:flex; align-items:center; justify-content:space-between; gap:16px}
+  .brand{font-size:14px; font-weight:600; letter-spacing:-.01em; color:var(--fg)}
+  .lang{display:inline-flex; gap:2px}
+  .lang-btn{
+    border:0; background:transparent; color:var(--muted); border-radius:999px;
+    padding:6px 12px; font:inherit; font-size:13.5px; font-weight:500; line-height:1.2;
+    letter-spacing:.01em; cursor:pointer; transition:color .2s, background .2s;
+  }
+  .lang-btn:hover{color:var(--fg)}
+  .lang-btn.on{background:var(--soft); color:var(--fg); font-weight:600}
+  h1{
+    margin:64px 0 0; font-size:clamp(44px,9vw,72px); font-weight:700;
+    line-height:1.05; letter-spacing:-.035em;
+  }
+  .meta{
+    margin:20px 0 0; color:var(--muted); font-size:clamp(19px,2.4vw,24px);
+    font-weight:400; line-height:1.42; letter-spacing:-.012em;
+  }
+
+  /* ---------- Sections ---------- */
+  .sec{margin-top:clamp(64px,11vw,104px)}
+  .sec h2{
+    margin:0 0 14px; padding:0; border:0;
+    font-size:13.5px; font-weight:600; letter-spacing:.09em;
+    color:var(--muted); line-height:1.4;
+  }
+
+  /* ---------- Lists ---------- */
+  .list{border-top:1px solid var(--line)}
+  .item{
+    display:grid; grid-template-columns:30px 1fr; column-gap:16px;
+    padding:26px 0; border-bottom:1px solid var(--line);
+  }
+  .item .idx{
+    width:auto; height:auto; margin:0; border:0; background:none; border-radius:0;
+    font-size:14px; font-weight:500; line-height:1.9; color:var(--muted);
+    font-variant-numeric:tabular-nums; letter-spacing:0; text-align:left;
+  }
+  .progress .item .idx{color:var(--accent)}
+  .item .t{
+    font-size:19px; font-weight:600; line-height:1.4; letter-spacing:-.018em;
+    text-wrap:pretty;
+  }
+  .item .d{
+    margin-top:6px; color:var(--muted); font-size:15.5px; line-height:1.55;
+    letter-spacing:-.005em; max-width:56ch; text-wrap:pretty;
+  }
+
+  /* ---------- Poll ---------- */
+  .poll{margin-top:4px}
+  .poll .q{
+    margin:0 0 24px; font-size:clamp(24px,3.6vw,32px); font-weight:700;
+    line-height:1.15; letter-spacing:-.028em;
+  }
+  .opt{
+    position:relative; display:flex; align-items:center; justify-content:space-between;
+    gap:12px; width:100%; min-height:54px; padding:0 18px; margin-top:10px;
+    border:0; border-radius:14px; background:var(--soft); color:var(--fg);
+    font:inherit; text-align:left; cursor:pointer; overflow:hidden;
+    transition:background .2s;
+  }
+  .opt:hover{background:var(--soft-hover)}
+  .opt:active{transform:scale(.995)}
+  .opt:disabled{opacity:.72; cursor:default; transform:none}
+  .bar{
+    position:absolute; left:0; top:0; bottom:0; width:0;
+    background:var(--accent-soft); border-radius:13px;
+    transition:width .55s cubic-bezier(.22,1,.36,1);
+  }
   .opt .l,.opt .n{position:relative}
-  .opt .l{font-size:15px;line-height:1.4}
-  .opt .n{flex:none;color:var(--muted);font-size:13.5px;font-variant-numeric:tabular-nums}
-  .poll-foot{display:flex;justify-content:space-between;gap:10px;margin-top:12px;color:var(--muted);font-size:13.5px;flex-wrap:wrap}
+  .opt .l{font-size:16px; font-weight:500; line-height:1.4; letter-spacing:-.01em}
+  .opt .n{flex:none; color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums}
+  .poll-foot{
+    display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    margin-top:16px; color:var(--muted); font-size:13.5px;
+  }
   .ok{color:var(--accent)}
-  .err{color:#c0392b}
-  .contact{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:12px}
-  .contact p{margin:0 0 12px;color:var(--muted);font-size:14.5px;line-height:1.7}
-  .mail-btn{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--accent);color:#fff;
-            font-size:14.5px;font-weight:600;text-decoration:none}
-  .mail-btn:hover{text-decoration:none;filter:brightness(1.06)}
-  .mail-addr{display:block;margin-top:10px;color:var(--muted);font-size:13.5px;word-break:break-all}
-  @media (prefers-color-scheme:dark){ .err{color:#ff7a7a} .mail-btn{color:#0e0e10} }
+  .err{color:var(--err)}
+
+  /* ---------- Contact ---------- */
+  .contact{margin-top:4px}
+  .contact p{
+    margin:0 0 28px; color:var(--muted); font-size:clamp(18px,2.2vw,21px);
+    line-height:1.5; letter-spacing:-.01em; max-width:32em; text-wrap:pretty;
+  }
+  .mail-btn{
+    display:inline-flex; align-items:center; padding:14px 28px; border-radius:999px;
+    background:var(--fg); color:var(--bg); font-size:16px; font-weight:600;
+    letter-spacing:-.01em; text-decoration:none;
+    transition:opacity .2s, transform .15s;
+  }
+  .mail-btn:hover{text-decoration:none; opacity:.86}
+  .mail-btn:active{transform:scale(.98)}
+  .mail-addr{
+    display:block; margin-top:16px; color:var(--muted); font-size:13.5px;
+    word-break:break-all;
+  }
+
+  /* ---------- Footer ---------- */
+  footer{
+    max-width:700px; margin:0 auto; padding:28px 28px 64px;
+    border-top:1px solid var(--line); color:var(--muted); font-size:12.5px;
+  }
+
+  /* ---------- Motion ---------- */
+  @media (prefers-reduced-motion:no-preference){
+    .hero, .sec{animation:rise .75s cubic-bezier(.22,1,.36,1) both}
+    .sec:nth-of-type(1){animation-delay:.06s}
+    .sec:nth-of-type(2){animation-delay:.12s}
+    .sec:nth-of-type(3){animation-delay:.18s}
+    .sec:nth-of-type(4){animation-delay:.24s}
+  }
+  @keyframes rise{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+
+  @media (max-width:480px){
+    body{font-size:16px}
+    .page{padding:0 20px 32px}
+    .hero{padding-top:24px}
+    h1{margin-top:48px; letter-spacing:-.03em}
+    .meta{margin-top:16px}
+    .item{grid-template-columns:22px 1fr; column-gap:10px; padding:22px 0}
+    .item .t{font-size:17.5px}
+    .item .d{font-size:15px}
+    footer{padding:24px 20px 48px}
+  }
 </style>
 </head>
 <body>
-<main style="padding-top:30px">
-  <div class="topbar">
-    <button type="button" class="lang-btn" id="lang-zh">中文</button>
-    <button type="button" class="lang-btn" id="lang-en">EN</button>
-  </div>
-  <h1 id="h1"></h1>
-  <p class="meta" id="sub"></p>
-
-  <h2 id="h-progress"></h2>
-  <div id="progress"></div>
-
-  <h2 id="h-next"></h2>
-  <div id="next"></div>
-
-  <h2 id="h-vote"></h2>
-  <div class="poll">
-    <div class="q" id="q"></div>
-    <div id="options"></div>
-    <div class="poll-foot">
-      <span id="total"></span>
-      <span id="notice" role="status"></span>
+<main class="page">
+  <header class="hero">
+    <div class="topline">
+      <span class="brand">熟塾 Shushu</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" id="lang-zh">中文</button>
+        <button type="button" class="lang-btn" id="lang-en">EN</button>
+      </div>
     </div>
-  </div>
+    <h1 id="h1"></h1>
+    <p class="meta" id="sub"></p>
+  </header>
 
-  <h2 id="h-contact"></h2>
-  <div class="contact">
-    <p id="contact-text"></p>
-    <a class="mail-btn" id="mail-btn" href="#"></a>
-    <span class="mail-addr">support@evokeself.com</span>
-  </div>
+  <section class="sec">
+    <h2 id="h-progress"></h2>
+    <div class="list progress" id="progress"></div>
+  </section>
+
+  <section class="sec">
+    <h2 id="h-next"></h2>
+    <div class="list" id="next"></div>
+  </section>
+
+  <section class="sec">
+    <h2 id="h-vote"></h2>
+    <div class="poll">
+      <div class="q" id="q"></div>
+      <div id="options"></div>
+      <div class="poll-foot">
+        <span id="total"></span>
+        <span id="notice" role="status"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 id="h-contact"></h2>
+    <div class="contact">
+      <p id="contact-text"></p>
+      <a class="mail-btn" id="mail-btn" href="#"></a>
+      <span class="mail-addr">support@evokeself.com</span>
+    </div>
+  </section>
 </main>
 <footer>© 2026 熟塾 Shushu</footer>
 <script>
