@@ -250,42 +250,28 @@
     }
   };
 
-  // 开发中:任务/计划模块当前最高优先级的五件事(面向用户描述,不写实现)
+  // 开发中:只保留当前真正在做的一件事(面向用户描述,不写实现)
   var IN_PROGRESS = [
-    { zh: ["今日页只留一个「今天」", "计划和到期复习合成同一份今日清单，不再两处各说各的。"],
-      en: ["One “today” on the Today page", "Your plan and due reviews become a single list — no more two competing counts."] },
-    { zh: ["从任务一步直达", "点任务上的「开始」直接进入对应的技能或章节去复习、刷题，不用再自己找。"],
-      en: ["One tap into a task", "“Start” on a task takes you straight to that skill or chapter to review or practise."] },
-    { zh: ["跨计划负载与一键重排", "看清未来几周的负担，一键把所有计划重新摊平，随时可撤销。"],
-      en: ["Load across plans, one-tap reschedule", "See the next few weeks at a glance, rebalance everything in one tap — and undo it."] },
-    { zh: ["阶段可编辑", "计划里的阶段能新增、改名、删除和调整目标。"],
-      en: ["Editable plan phases", "Add, rename, remove and re-target the phases inside a plan."] },
-    { zh: ["任务类型更准", "拆解任务时自动分清复习、刷题、阅读，并标好科目与章节。"],
-      en: ["Smarter task types", "Plan breakdowns tell review, practice and reading apart, and tag subject and chapter."] }
+    { zh: ["计划拆解接入目标与课程", "让 AI 把计划拆成任务时自动标好每条的课程和目标，仍然由你确认后才采用。"],
+      en: ["Plan breakdown that knows courses & goals", "AI drafts plan tasks already tagged to the right course and goal — adopted only when you approve."] }
   ];
 
-  // 待开发:剩余未开发的大块,粗粒度优先级排序(前十项)
+  // 待开发:真实剩余待做的项(按当前优先级粗粒度排序)
   var UP_NEXT = [
+    { zh: ["元灵自动总结经验", "不用手动设格式，元灵会从每次对话里自己总结你偏好的讲解结构，越聊越贴合。"],
+      en: ["Your tutor learns how to answer", "No manual formatting setup — your tutor picks up your preferred explanation structure from your conversations."] },
+    { zh: ["复习完顺手结任务", "复习够了就在计划页提示你勾掉对应任务，只建议，绝不自动改。"],
+      en: ["Tick off tasks from your review", "When a task's reviews are done, the plan page suggests checking it off — a suggestion, never automatic."] },
+    { zh: ["目标模板库", "考研、考证、语言、项目等现成目标树，一键开始，再改成自己的。"],
+      en: ["Goal templates", "Ready-made goals for exams, certificates, languages and projects — start in one tap and adjust."] },
+    { zh: ["目标周复盘", "每周报告和 PDF 增加目标进度段落，一眼看清离期限还有多远。"],
+      en: ["Weekly goal review", "Your weekly report and PDF gain a goal-progress section — see how far you are from each deadline."] },
+    { zh: ["在更多地方看目标进度", "小组件、锁屏和 Apple Watch 上直接看到目标进度与剩余天数。"],
+      en: ["Goal progress everywhere", "See goal progress and days left right on widgets, the Lock Screen and Apple Watch."] },
+    { zh: ["旧数据平滑升级", "无目标的计划、多课程任务和同步快照统一验收，升级后不丢不乱。"],
+      en: ["Smooth upgrade for old data", "Goal-less plans, multi-course tasks and sync snapshots verified together — nothing lost or mixed up."] },
     { zh: ["稳定性与质量看护", "崩溃监控、问题追踪与自动质量评测，让每一版都更放心。"],
-      en: ["Stability & quality guardrails", "Crash reporting, issue tracking and automated quality checks for every release."] },
-    { zh: ["Anki 互操作与回迁", "直接导入 Anki 牌组（含媒体与进度），也能导出回 Anki，学习进度不锁死。"],
-      en: ["Anki import & export", "Bring Anki decks in with media and progress, and export back out — your progress stays yours."] },
-    { zh: ["多端补齐", "小组件上直接判定、锁屏与灵动岛倒计时、快捷指令、Mac 菜单栏速复习。"],
-      en: ["Everywhere you study", "Review from the widget, Live Activity on the Lock Screen, Shortcuts, and a Mac menu-bar quick review."] },
-    { zh: ["断网也不丢", "网络不好时先记下、恢复后自动补上；多设备之间更稳地合并。"],
-      en: ["Works offline too", "Keep going without a connection and sync later; steadier merging across devices."] },
-    { zh: ["自适应课程", "按你的掌握情况自动决定下一步学什么，而不是按固定顺序。"],
-      en: ["Adaptive course path", "The next thing to learn is chosen from what you have actually mastered."] },
-    { zh: ["发音评测与语音报告", "跟读打分、语音学习会话，并汇入每周学习报告。"],
-      en: ["Pronunciation & voice reports", "Speak-and-score practice, voice study sessions, rolled into your weekly report."] },
-    { zh: ["睡眠节律", "结合作息与睡眠数据，把复习安排在更合适的时间。"],
-      en: ["Sleep-aware scheduling", "Use your sleep and routine to put reviews where they fit better."] },
-    { zh: ["变式题防污染", "新出的练习题与已有题查重，避免换汤不换药。"],
-      en: ["No recycled questions", "New practice questions are checked against existing ones, so variants stay genuinely new."] },
-    { zh: ["教师仪表盘与技能包分享", "给老师的一页式学情视图；把技能卡包一键分享给别人。"],
-      en: ["Teacher dashboard & deck sharing", "A one-page view of student progress for teachers, and one-tap sharing of skill decks."] },
-    { zh: ["公测与上架", "TestFlight 公测通道，以及国内应用商店上架准备。"],
-      en: ["Beta & store rollout", "A TestFlight beta channel and preparation for the China app stores."] }
+      en: ["Stability & quality guardrails", "Crash reporting, issue tracking and automated quality checks for every release."] }
   ];
 
   var POLL = {
